@@ -50,7 +50,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       </head>
       <body className="min-h-full flex flex-col antialiased">
         <Header />
-        <main className="flex-grow w-full">{children}</main>
+        <main className="site-enter flex-grow w-full">{children}</main>
         <Footer />
       </body>
     </html>

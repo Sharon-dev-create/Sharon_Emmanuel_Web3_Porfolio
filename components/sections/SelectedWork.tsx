@@ -49,7 +49,7 @@ export default function SelectedWork() {
             return (
               <article
                 key={project.slug}
-                className="group overflow-hidden rounded-2xl border border-editorial-border bg-surface transition-[border-color,transform,box-shadow] duration-300 hover:-translate-y-1 hover:border-foreground/30 hover:shadow-[0_18px_45px_rgba(32,33,30,0.08)]"
+                className="work-card group overflow-hidden rounded-2xl border border-editorial-border bg-surface transition-[border-color,transform,box-shadow] duration-300 hover:-translate-y-1 hover:border-foreground/30 hover:shadow-[0_18px_45px_rgba(32,33,30,0.08)]"
               >
                 <Link
                   href={`/projects/${project.slug}`}
