@@ -22,16 +22,6 @@ const education = [
   { title: "Solidity Smart Contract Development", organization: "Cyfrin Updraft", year: "Professional Certification" },
 ];
 
-const capabilities = [
-  ["Smart Contract Engineering", "Design and implement secure protocol logic with access control, financial accounting and failure-safe state transitions."],
-  ["Blockchain & Protocol Integration", "Connect smart contracts to applications, RPC infrastructure, events and cross-chain services."],
-  ["DeFi & Financial Infrastructure", "Build collateral, lending, escrow, staking, crowdfunding, stablecoin and settlement workflows."],
-  ["Cross-Chain Systems", "Coordinate financial obligations and protocol interactions across EVM and non-EVM networks."],
-  ["Web3 Frontend Applications", "Create responsive, wallet-connected interfaces with reliable contract and asynchronous state handling."],
-  ["Smart Contract Testing & Security", "Apply unit, fuzz, invariant and integration testing plus replay protection and edge-case remediation."],
-  ["Technical Documentation & Developer Enablement", "Turn complex protocol behavior into practical documentation, exercises and developer resources."],
-];
-
 const contributions = [
   ["Veritasor", "Cookie consent enforcement, consent-aware browser storage, preference synchronization and privacy regression testing."],
   ["StellarProof", "Reusable frontend pagination, offset-based navigation, loading/error/empty states and pagination metadata validation."],
@@ -129,19 +119,6 @@ export default function AboutPage() {
             ))}
           </ul>
         </div>
-      </section>
-
-      <section className="grid grid-cols-1 md:grid-cols-12 gap-gutter mt-section">
-        <div className="md:col-span-12 border-t border-editorial-border pt-4 mb-10">
-          <Eyebrow>04/ WHAT I BUILD</Eyebrow>
-        </div>
-        {capabilities.map(([title, description], index) => (
-          <article key={title} className="md:col-span-6 border-t border-editorial-border py-6">
-            <span className="font-mono text-label text-muted">0{index + 1}</span>
-            <h2 className="mt-3 font-display text-headline-md">{title}</h2>
-            <p className="mt-3 max-w-xl font-body text-body-md text-muted-variant">{description}</p>
-          </article>
-        ))}
       </section>
 
       <section className="grid grid-cols-1 md:grid-cols-12 gap-gutter mt-section">
