@@ -5,47 +5,63 @@ export type SkillGroup = {
 
 export const skillGroups: SkillGroup[] = [
   {
-    title: "Blockchain & smart contracts",
+    title: "Programming languages",
     skills: [
-      "Solidity, Ethereum & EVM",
-      "Rust & NEAR near-sdk",
-      "Foundry, Anvil & Hardhat",
-      "ERC-20, NEP-141 & token integrations",
-      "Escrow, staking & time-based claims",
-      "Access control, pause controls & payout accounting",
-      "wagmi, viem, Ethers.js & wallet integration",
+      "Solidity", "TypeScript", "JavaScript", "Rust", "HTML", "CSS",
+    ],
+  },
+  {
+    title: "Smart contract engineering",
+    skills: [
+      "Foundry", "Hardhat", "OpenZeppelin", "Chainlink", "ERC-20", "ERC-721",
+      "Smart contract architecture", "Role-based access control",
+      "Financial accounting invariants", "Gas optimization", "Smart contract security",
+    ],
+  },
+  {
+    title: "Blockchain ecosystems",
+    skills: [
+      "Ethereum", "Base", "Unichain", "NEAR Protocol", "Reactive Network",
+      "Stellar Soroban", "Arc",
+    ],
+  },
+  {
+    title: "Web3 integration",
+    skills: [
+      "Viem", "Wagmi", "Ethers.js", "Web3.js", "RainbowKit",
+      "Wallet integration", "RPC integration", "Contract ABI integration",
+      "Cross-chain communication", "Event-driven applications",
     ],
   },
   {
     title: "Frontend engineering",
     skills: [
-      "HTML, CSS, JavaScript & TypeScript",
-      "React, Next.js & Vite",
-      "Tailwind CSS & responsive layouts",
-      "Semantic HTML, Flexbox & CSS Grid",
-      "Wallet-connected dApps and dashboards",
-      "REST API integration",
+      "React", "Next.js", "Tailwind CSS", "Framer Motion",
+      "Responsive web development", "Custom React hooks",
+      "API integration", "Asynchronous state management",
     ],
   },
   {
-    title: "Backend & databases",
+    title: "Backend & data infrastructure",
     skills: [
-      "Node.js & TypeScript services",
-      "REST APIs & JSON-RPC clients",
-      "PostgreSQL, SQL schemas & migrations",
-      "Idempotent jobs & lease-based coordination",
-      "Event indexing, reconciliation & provider adapters",
+      "Node.js", "REST APIs", "PostgreSQL", "Supabase",
+      "Database migrations", "Service integration",
     ],
   },
   {
-    title: "Developer tools & infrastructure",
+    title: "Testing & security",
     skills: [
-      "Rust and TypeScript unit and integration tests",
-      "Foundry local EVM testing",
-      "PostgreSQL integration testing",
-      "Git, GitHub, Linux & Bash",
-      "NEAR CLI & cargo-near",
-      "Cross-stack debugging",
+      "Unit testing", "Integration testing", "Fuzz testing", "Invariant testing",
+      "Regression testing", "Vulnerability remediation", "Edge-case analysis",
+      "Replay protection", "Failure recovery",
+    ],
+  },
+  {
+    title: "Engineering practices",
+    skills: [
+      "Git and GitHub", "Linux and Bash", "npm and pnpm", "Vercel",
+      "System design", "Technical documentation", "Code reviews",
+      "Open-source collaboration", "Developer mentorship",
     ],
   },
 ];

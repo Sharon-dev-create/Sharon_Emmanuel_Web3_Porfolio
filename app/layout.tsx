@@ -10,13 +10,13 @@ export const metadata: Metadata = {
     icon: "/icon.svg",
     shortcut: "/icon.svg",
   },
-  title: "Sharon Emmanuel — Software Engineer, Full-Stack & Web3 Developer",
+  title: "Sharon Emmanuel — Blockchain & Integration Engineer",
   description:
-    "Software engineer and product builder working across responsive web applications, backend services, databases, and blockchain systems.",
+    "Blockchain engineer specializing in Solidity, TypeScript, Web3 infrastructure, DeFi and smart contract integration.",
   openGraph: {
-    title: "Sharon Emmanuel — Software Engineer & Web3 Developer",
+    title: "Sharon Emmanuel — Blockchain & Web3 Integration Engineer",
     description:
-      "Building digital products across frontend, backend, and blockchain infrastructure.",
+      "Solidity, TypeScript, DeFi, cross-chain systems and end-to-end Web3 product development.",
     type: "website",
     images: ["/Portfolio-Img.png"],
   },

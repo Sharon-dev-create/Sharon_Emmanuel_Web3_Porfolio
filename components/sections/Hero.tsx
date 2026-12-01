@@ -8,19 +8,23 @@ export default function Hero() {
       <div className="grid grid-cols-1 gap-8">
         <div className="max-w-6xl">
           <div className="mb-5 flex items-center gap-3">
-            <Eyebrow>SOFTWARE ENGINEER</Eyebrow>
+            <Eyebrow>BLOCKCHAIN &amp; INTEGRATION ENGINEER</Eyebrow>
             <span className="hidden h-px w-12 bg-accent-green sm:block" />
-            <span className="hidden font-mono text-label uppercase text-muted-variant sm:inline">FULL-STACK / WEB3</span>
+            <span className="hidden font-mono text-label uppercase text-muted-variant sm:inline">SOLIDITY / TYPESCRIPT / DEFI</span>
           </div>
           <p className="mb-3 font-mono text-label uppercase tracking-[0.16em] text-muted-variant">SHARON EMMANUEL</p>
           <h1 className="max-w-6xl font-display text-[clamp(2.7rem,8vw,8rem)] leading-[0.92] tracking-[-0.07em]">
-            I build software that moves <span className="text-accent-green">ideas into reality.</span>
+            Blockchain &amp; <span className="text-accent-green">Integration Engineer</span>
           </h1>
+          <p className="mt-4 font-mono text-label uppercase tracking-[0.14em] text-muted-variant">
+            SOLIDITY · TYPESCRIPT · WEB3 INFRASTRUCTURE · DEFI
+          </p>
           <p className="mt-6 max-w-xl font-body text-body-lg text-foreground/75">
-            I engineer digital products from interface to infrastructure, spanning modern web applications, blockchain systems, and the services that connect them.
+            I build secure smart contracts, integrate blockchain infrastructure and develop decentralized products that solve real-world problems. My work spans DeFi, cross-chain systems, tokenized applications and developer enablement.
           </p>
           <div className="mt-6 flex flex-wrap gap-3">
             <ArrowLink href="#work" className="border-foreground bg-foreground px-5 py-4 text-background hover:bg-accent-green hover:border-accent-green">EXPLORE MY WORK</ArrowLink>
+            <ArrowLink href="/Sharon_Emmanuel_Resume.pdf" className="border-editorial-border px-5 py-4" download>DOWNLOAD CV</ArrowLink>
             <ArrowLink href="#contact" className="border-editorial-border px-5 py-4">GET IN TOUCH</ArrowLink>
           </div>
           <div className="mt-4 flex flex-wrap gap-5 font-mono text-label uppercase text-muted">

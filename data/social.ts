@@ -1,10 +1,11 @@
 export const social = {
   name: "Sharon Emmanuel",
-  role: "Software Engineer | Full-Stack & Web3 Developer | Product Builder",
+  role: "Blockchain & Integration Engineer",
   positioning:
-    "I build software products across frontend, backend, databases, and blockchain infrastructure.",
+    "I build secure smart contracts, integrate blockchain infrastructure, and develop decentralized products.",
   github: "https://github.com/Sharon-dev-create",
-  email: "sharonemma2000@gmail.com",
-  phones: ["09138122704", "09136025092"],
+  linkedin: "https://linkedin.com/in/sharon-emmanuel-040564255/",
+  portfolio: "https://sharon-emmanuel-web3-porfolio.vercel.app/",
+  email: "topgee171@gmail.com",
   location: "Based in Nigeria || Works Globally",
 };

@@ -2,7 +2,9 @@ import type { Metadata } from "next";
 import { skillGroups } from "@/data/skills";
 
 export const metadata: Metadata = {
-  title: "Skills — Sharon Emmanuel",
+  title: "Technical Skills — Blockchain, Solidity & Web3",
+  description:
+    "Solidity, TypeScript, Foundry, DeFi, cross-chain integration, Web3 frontend engineering and smart contract security skills.",
 };
 
 export default function SkillsPage() {

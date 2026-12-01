@@ -19,7 +19,7 @@ export default function ContactPage() {
           </h1>
           <Divider className="mb-12" />
           <p className="font-body text-body-lg text-muted-variant max-w-3xl mb-16">
-            I’m open to software engineering opportunities, freelance development, product collaborations, and Web3 engineering projects.
+            I’m open to blockchain engineering opportunities, integration work, product collaborations, and Web3 development projects.
           </p>
           <ContactForm />
         </div>
