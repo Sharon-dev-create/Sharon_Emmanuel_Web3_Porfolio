@@ -11,8 +11,6 @@ export function generateStaticParams() {
   return [
     { slug: "covenant" },
     { slug: "ed3hub" },
-    { slug: "fundflow" },
-    { slug: "stablecoin" },
   ];
 }
 
