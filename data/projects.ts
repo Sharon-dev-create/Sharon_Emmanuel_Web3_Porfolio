@@ -22,6 +22,42 @@ export type Project = {
 export const projects: Project[] = [
   {
     number: "01",
+    slug: "covenant",
+    name: "COVENANT",
+    title: "COVENANT: CROSS-CHAIN CREDIT INFRASTRUCTURE",
+    summary:
+      "A cross-chain financial infrastructure project designed to coordinate obligations and settlement across blockchain networks.",
+    tags: ["SOLIDITY", "BASE", "UNICHAIN", "REACTIVE"],
+    concepts: [
+      "Cross-chain credit obligations",
+      "Collateral and repayment workflows",
+      "Reactive cross-chain automation",
+      "Financial safety invariants",
+      "Callback authentication",
+      "Replay protection",
+    ],
+    github: "https://github.com/Sharon-dev-create/covenant",
+    sections: [
+      {
+        heading: "The problem",
+        body: ["Financial obligations coordinated across multiple networks require explicit state, authenticated callbacks and recovery behavior to avoid inconsistent settlement."],
+      },
+      {
+        heading: "Solution and contribution",
+        body: ["Covenant explores Solidity-based financial protocol architecture for cross-chain credit coordination across Base and Unichain, with collateral and repayment workflows."],
+      },
+      {
+        heading: "Engineering challenges",
+        body: ["The design emphasizes callback authentication, replay protection, financial safety invariants, failure recovery and integration troubleshooting."],
+      },
+      {
+        heading: "Testing and current status",
+        body: ["The repository is used for development and testing. No production readiness or live deployment should be inferred until the implementation and operational evidence are verified."],
+      },
+    ],
+  },
+  {
+    number: "06",
     slug: "disburse",
     name: "DISBURSE",
     image: "/disburse-dashboard.png",
@@ -45,6 +81,88 @@ export const projects: Project[] = [
         heading: "The problem",
         body: [
           "Teams paying contributors across blockchain networks need a reliable way to set budgets, coordinate payout states, and understand what evidence supports each outcome. Disburse is designed to make those controls and records explicit.",
+        ],
+      },
+      {
+        number: "03",
+        slug: "ed3hub",
+        name: "ED3HUB",
+        title: "ED3HUB: WEB3 EDUCATIONAL INFRASTRUCTURE",
+        summary:
+          "A decentralized educational platform integrating learning workflows with blockchain payments, tokenized incentives and NFT credentials.",
+        tags: ["SOLIDITY", "ETHEREUM", "ERC-20", "ERC-721"],
+        concepts: [
+          "Course enrollment and completion",
+          "ETH and ERC-20 payments",
+          "Escrow and payment distribution",
+          "NFT certificate issuance",
+          "Instructor withdrawals",
+          "Platform fee configuration",
+        ],
+        github: "https://github.com/Sharon-dev-create/Ed3Hub-Smart-Contract",
+        sections: [
+          {
+            heading: "The problem",
+            body: ["Educational platforms need verifiable completion records and transparent payment flows while supporting configurable incentives and instructor payouts."],
+          },
+          {
+            heading: "Solution and contribution",
+            body: ["Ed3Hub integrates Solidity smart contract functionality with course enrollment, completion, payment, escrow and incentive workflows."],
+          },
+          {
+            heading: "Security and testing",
+            body: ["The implementation applies access control and reentrancy protection patterns and is supported by smart contract testing and deployment workflows."],
+          },
+          {
+            heading: "Current status",
+            body: ["The repository is the smart contract project for Ed3Hub. Deployment and production readiness should be verified separately."],
+          },
+        ],
+      },
+      {
+        number: "04",
+        slug: "fundflow",
+        name: "FUNDFLOW",
+        title: "FUNDFLOW: DECENTRALIZED CROWDFUNDING",
+        summary:
+          "A full-stack decentralized crowdfunding application for campaign creation and wallet-funded contributions.",
+        tags: ["SOLIDITY", "NEXT.JS", "WAGMI", "VIEM", "RAINBOWKIT"],
+        concepts: ["Campaign creation", "ETH contributions", "Wallet integration", "Ethereum Sepolia", "Funding deadlines"],
+        github: "https://github.com/Sharon-dev-create/fundflow-crowdfunding-dapp",
+        sections: [
+          {
+            heading: "Overview",
+            body: ["FundFlow enables campaign creation and ETH contributions through a wallet-connected decentralized application."],
+          },
+          {
+            heading: "Technology",
+            body: ["The stack combines Solidity crowdfunding contracts with Next.js, Wagmi, Viem and RainbowKit, configured for Ethereum Sepolia development."],
+          },
+          {
+            heading: "Testing and status",
+            body: ["Campaign behavior should be validated in testnet environments. The repository and deployment evidence determine current development status."],
+          },
+        ],
+      },
+      {
+        number: "05",
+        slug: "stablecoin",
+        name: "DSC ENGINE",
+        title: "DSCENGINE: DECENTRALIZED STABLECOIN",
+        summary:
+          "A collateral-backed stablecoin protocol with minting, burning and liquidation mechanisms.",
+        tags: ["SOLIDITY", "CHAINLINK", "FOUNDRY"],
+        concepts: ["Collateral-backed minting", "Burning", "Liquidation", "Chainlink price feeds", "Fuzz testing", "Invariant testing"],
+        github: "https://github.com/Sharon-dev-create/decentralized-stablecoin",
+        sections: [
+          {
+            heading: "Protocol overview",
+            body: ["DSCEngine explores collateral-backed stablecoin accounting, minting, burning and liquidation behavior."],
+          },
+          {
+            heading: "Safety and testing",
+            body: ["Chainlink price feeds support collateral valuation. Foundry fuzz and invariant tests are used to investigate protocol edge cases and accounting behavior."],
+          },
         ],
       },
       {
@@ -80,7 +198,7 @@ export const projects: Project[] = [
     ],
   },
   {
-    number: "02",
+    number: "07",
     slug: "nextkey",
     name: "NEXTKEY",
     image: "/nextkey-homepage.png",
@@ -100,7 +218,7 @@ export const projects: Project[] = [
       "Claim delays",
       "Time-based state transitions",
     ],
-    github: "https://github.com/Sharon-dev-create/nextkey",
+    github: "https://github.com/Sharon-dev-create/nextkey_dapp",
     sections: [
       {
         heading: "Overview",
@@ -159,7 +277,7 @@ export const projects: Project[] = [
     ],
   },
   {
-    number: "03",
+    number: "08",
     slug: "crowdfunding",
     name: "CROWDFUNDING DAPP",
     image: "/Crowdfunding-dapp.png",
@@ -174,7 +292,7 @@ export const projects: Project[] = [
       "Withdrawals",
       "Wallet integration",
     ],
-    github: "https://github.com/Sharon-dev-create/crowdfunding-d-app",
+    github: "https://github.com/Sharon-dev-create/Crowdfunding-dApp",
     liveUrl: "https://crowdfunding-d-app-omega.vercel.app/",
     sections: [
       {
@@ -210,7 +328,7 @@ export const projects: Project[] = [
     ],
   },
   {
-    number: "04",
+    number: "09",
     slug: "nexus",
     name: "NEXUS DEFI STAKING",
     image: "/nexus-homepage.png",

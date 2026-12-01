@@ -77,7 +77,7 @@ export default function SelectedWork() {
 
                 <div className="flex min-h-[230px] flex-col p-5 sm:p-6 md:min-h-[245px] md:p-7">
                   <div className="mb-3 flex items-center justify-between gap-4">
-                    <span className="font-mono text-[10px] tracking-[0.1em] text-muted">{project.number} / 04</span>
+                    <span className="font-mono text-[10px] tracking-[0.1em] text-muted">{project.number} / {projects.length.toString().padStart(2, "0")}</span>
                     <span className="font-mono text-[10px] uppercase tracking-[0.08em] text-accent-green">{project.name}</span>
                   </div>
                   <h3 className="mb-3 font-display text-xl font-medium leading-tight tracking-[-0.04em] md:text-2xl">

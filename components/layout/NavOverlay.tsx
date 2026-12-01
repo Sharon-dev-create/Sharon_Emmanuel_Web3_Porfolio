@@ -92,6 +92,14 @@ export default function NavOverlay({
           >
             EMAIL
           </a>
+          <a
+            href={social.linkedin}
+            target="_blank"
+            rel="noreferrer"
+            className="text-muted-variant hover:text-foreground transition-colors duration-300 underline-offset-4 hover:underline"
+          >
+            LINKEDIN
+          </a>
         </div>
       </div>
     </div>
