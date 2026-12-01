@@ -57,7 +57,89 @@ export const projects: Project[] = [
     ],
   },
   {
-    number: "06",
+    number: "02",
+    slug: "ed3hub",
+    name: "ED3HUB",
+    title: "ED3HUB: WEB3 EDUCATIONAL INFRASTRUCTURE",
+    summary:
+      "A decentralized educational platform integrating learning workflows with blockchain payments, tokenized incentives and NFT credentials.",
+    tags: ["SOLIDITY", "ETHEREUM", "ERC-20", "ERC-721"],
+    concepts: [
+      "Course enrollment and completion",
+      "ETH and ERC-20 payments",
+      "Escrow and payment distribution",
+      "NFT certificate issuance",
+      "Instructor withdrawals",
+      "Platform fee configuration",
+    ],
+    github: "https://github.com/Sharon-dev-create/Ed3Hub-Smart-Contract",
+    sections: [
+      {
+        heading: "The problem",
+        body: ["Educational platforms need verifiable completion records and transparent payment flows while supporting configurable incentives and instructor payouts."],
+      },
+      {
+        heading: "Solution and contribution",
+        body: ["Ed3Hub integrates Solidity smart contract functionality with course enrollment, completion, payment, escrow and incentive workflows."],
+      },
+      {
+        heading: "Security and testing",
+        body: ["The implementation applies access control and reentrancy protection patterns and is supported by smart contract testing and deployment workflows."],
+      },
+      {
+        heading: "Current status",
+        body: ["The repository is the smart contract project for Ed3Hub. Deployment and production readiness should be verified separately."],
+      },
+    ],
+  },
+  {
+    number: "03",
+    slug: "fundflow",
+    name: "FUNDFLOW",
+    title: "FUNDFLOW: DECENTRALIZED CROWDFUNDING",
+    summary:
+      "A full-stack decentralized crowdfunding application for campaign creation and wallet-funded contributions.",
+    tags: ["SOLIDITY", "NEXT.JS", "WAGMI", "VIEM", "RAINBOWKIT"],
+    concepts: ["Campaign creation", "ETH contributions", "Wallet integration", "Ethereum Sepolia", "Funding deadlines"],
+    github: "https://github.com/Sharon-dev-create/fundflow-crowdfunding-dapp",
+    sections: [
+      {
+        heading: "Overview",
+        body: ["FundFlow enables campaign creation and ETH contributions through a wallet-connected decentralized application."],
+      },
+      {
+        heading: "Technology",
+        body: ["The stack combines Solidity crowdfunding contracts with Next.js, Wagmi, Viem and RainbowKit, configured for Ethereum Sepolia development."],
+      },
+      {
+        heading: "Testing and status",
+        body: ["Campaign behavior should be validated in testnet environments. The repository and deployment evidence determine current development status."],
+      },
+    ],
+  },
+  {
+    number: "04",
+    slug: "stablecoin",
+    name: "DSC ENGINE",
+    title: "DSCENGINE: DECENTRALIZED STABLECOIN",
+    summary:
+      "A collateral-backed stablecoin protocol with minting, burning and liquidation mechanisms.",
+    tags: ["SOLIDITY", "CHAINLINK", "FOUNDRY"],
+    concepts: ["Collateral-backed minting", "Burning", "Liquidation", "Chainlink price feeds", "Fuzz testing", "Invariant testing"],
+    github: "https://github.com/Sharon-dev-create/decentralized-stablecoin",
+    sections: [
+      {
+        heading: "Protocol overview",
+        body: ["DSCEngine explores collateral-backed stablecoin accounting, minting, burning and liquidation behavior."],
+      },
+      {
+        heading: "Safety and testing",
+        body: ["Chainlink price feeds support collateral valuation. Foundry fuzz and invariant tests are used to investigate protocol edge cases and accounting behavior."],
+      },
+    ],
+  },
+  {
+    number: "05",
     slug: "disburse",
     name: "DISBURSE",
     image: "/disburse-dashboard.png",
@@ -81,88 +163,6 @@ export const projects: Project[] = [
         heading: "The problem",
         body: [
           "Teams paying contributors across blockchain networks need a reliable way to set budgets, coordinate payout states, and understand what evidence supports each outcome. Disburse is designed to make those controls and records explicit.",
-        ],
-      },
-      {
-        number: "03",
-        slug: "ed3hub",
-        name: "ED3HUB",
-        title: "ED3HUB: WEB3 EDUCATIONAL INFRASTRUCTURE",
-        summary:
-          "A decentralized educational platform integrating learning workflows with blockchain payments, tokenized incentives and NFT credentials.",
-        tags: ["SOLIDITY", "ETHEREUM", "ERC-20", "ERC-721"],
-        concepts: [
-          "Course enrollment and completion",
-          "ETH and ERC-20 payments",
-          "Escrow and payment distribution",
-          "NFT certificate issuance",
-          "Instructor withdrawals",
-          "Platform fee configuration",
-        ],
-        github: "https://github.com/Sharon-dev-create/Ed3Hub-Smart-Contract",
-        sections: [
-          {
-            heading: "The problem",
-            body: ["Educational platforms need verifiable completion records and transparent payment flows while supporting configurable incentives and instructor payouts."],
-          },
-          {
-            heading: "Solution and contribution",
-            body: ["Ed3Hub integrates Solidity smart contract functionality with course enrollment, completion, payment, escrow and incentive workflows."],
-          },
-          {
-            heading: "Security and testing",
-            body: ["The implementation applies access control and reentrancy protection patterns and is supported by smart contract testing and deployment workflows."],
-          },
-          {
-            heading: "Current status",
-            body: ["The repository is the smart contract project for Ed3Hub. Deployment and production readiness should be verified separately."],
-          },
-        ],
-      },
-      {
-        number: "04",
-        slug: "fundflow",
-        name: "FUNDFLOW",
-        title: "FUNDFLOW: DECENTRALIZED CROWDFUNDING",
-        summary:
-          "A full-stack decentralized crowdfunding application for campaign creation and wallet-funded contributions.",
-        tags: ["SOLIDITY", "NEXT.JS", "WAGMI", "VIEM", "RAINBOWKIT"],
-        concepts: ["Campaign creation", "ETH contributions", "Wallet integration", "Ethereum Sepolia", "Funding deadlines"],
-        github: "https://github.com/Sharon-dev-create/fundflow-crowdfunding-dapp",
-        sections: [
-          {
-            heading: "Overview",
-            body: ["FundFlow enables campaign creation and ETH contributions through a wallet-connected decentralized application."],
-          },
-          {
-            heading: "Technology",
-            body: ["The stack combines Solidity crowdfunding contracts with Next.js, Wagmi, Viem and RainbowKit, configured for Ethereum Sepolia development."],
-          },
-          {
-            heading: "Testing and status",
-            body: ["Campaign behavior should be validated in testnet environments. The repository and deployment evidence determine current development status."],
-          },
-        ],
-      },
-      {
-        number: "05",
-        slug: "stablecoin",
-        name: "DSC ENGINE",
-        title: "DSCENGINE: DECENTRALIZED STABLECOIN",
-        summary:
-          "A collateral-backed stablecoin protocol with minting, burning and liquidation mechanisms.",
-        tags: ["SOLIDITY", "CHAINLINK", "FOUNDRY"],
-        concepts: ["Collateral-backed minting", "Burning", "Liquidation", "Chainlink price feeds", "Fuzz testing", "Invariant testing"],
-        github: "https://github.com/Sharon-dev-create/decentralized-stablecoin",
-        sections: [
-          {
-            heading: "Protocol overview",
-            body: ["DSCEngine explores collateral-backed stablecoin accounting, minting, burning and liquidation behavior."],
-          },
-          {
-            heading: "Safety and testing",
-            body: ["Chainlink price feeds support collateral valuation. Foundry fuzz and invariant tests are used to investigate protocol edge cases and accounting behavior."],
-          },
         ],
       },
       {
@@ -198,7 +198,7 @@ export const projects: Project[] = [
     ],
   },
   {
-    number: "07",
+    number: "06",
     slug: "nextkey",
     name: "NEXTKEY",
     image: "/nextkey-homepage.png",
@@ -277,7 +277,7 @@ export const projects: Project[] = [
     ],
   },
   {
-    number: "08",
+    number: "07",
     slug: "crowdfunding",
     name: "CROWDFUNDING DAPP",
     image: "/Crowdfunding-dapp.png",
@@ -328,7 +328,7 @@ export const projects: Project[] = [
     ],
   },
   {
-    number: "09",
+    number: "08",
     slug: "nexus",
     name: "NEXUS DEFI STAKING",
     image: "/nexus-homepage.png",

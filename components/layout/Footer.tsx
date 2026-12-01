@@ -29,6 +29,14 @@ export default function Footer() {
           >
             Email
           </a>
+          <a
+            href={social.linkedin}
+            target="_blank"
+            rel="noreferrer"
+            className="text-muted-variant hover:text-foreground transition-colors duration-300 underline-offset-4 hover:underline"
+          >
+            LinkedIn
+          </a>
         </div>
       </div>
     </footer>

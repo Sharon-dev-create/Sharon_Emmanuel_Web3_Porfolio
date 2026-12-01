@@ -29,6 +29,7 @@ export default function Hero() {
           </div>
           <div className="mt-4 flex flex-wrap gap-5 font-mono text-label uppercase text-muted">
             <a href={social.github} target="_blank" rel="noreferrer" className="link-underline">GitHub ↗</a>
+            <a href={social.linkedin} target="_blank" rel="noreferrer" className="link-underline">LinkedIn ↗</a>
             <a href={`mailto:${social.email}`} className="link-underline">Email ↗</a>
           </div>
         </div>
