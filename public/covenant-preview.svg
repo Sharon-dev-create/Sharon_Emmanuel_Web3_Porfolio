@@ -1,36 +1,46 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" fill="none">
   <defs>
-    <linearGradient id="background" x1="0" y1="0" x2="1200" y2="720" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#17251E"/>
-      <stop offset="1" stop-color="#2B4437"/>
+    <linearGradient id="wave" x1="728" y1="275" x2="1057" y2="548" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8434E8" stop-opacity=".48"/>
+      <stop offset=".55" stop-color="#6030C8" stop-opacity=".74"/>
+      <stop offset="1" stop-color="#241454" stop-opacity=".82"/>
     </linearGradient>
-    <linearGradient id="glow" x1="600" y1="100" x2="600" y2="600" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#B8D7A7" stop-opacity=".2"/>
-      <stop offset="1" stop-color="#B8D7A7" stop-opacity="0"/>
-    </linearGradient>
+    <radialGradient id="violetGlow" cx="0" cy="0" r="1" gradientTransform="matrix(-270 247 -237 -259 1055 410)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#A445FF" stop-opacity=".68"/>
+      <stop offset="1" stop-color="#6A2BCB" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="cyanGlow" cx="0" cy="0" r="1" gradientTransform="matrix(0 42 -42 0 1024 332)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8DF8F1" stop-opacity=".9"/>
+      <stop offset="1" stop-color="#4CD9DB" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="clip">
+      <rect width="1200" height="720" rx="24"/>
+    </clipPath>
   </defs>
-  <rect width="1200" height="720" fill="url(#background)"/>
-  <circle cx="602" cy="324" r="290" fill="url(#glow)"/>
-  <path d="M0 562H1200" stroke="#D8E6D6" stroke-opacity=".12"/>
-  <path d="M74 0V720M1126 0V720" stroke="#D8E6D6" stroke-opacity=".08"/>
-  <text x="88" y="106" fill="#BDD4B5" font-family="monospace" font-size="18" letter-spacing="4">CROSS-CHAIN CREDIT</text>
-  <text x="88" y="172" fill="#F3F4EC" font-family="Arial, sans-serif" font-size="52" font-weight="600" letter-spacing="-2">COVENANT</text>
-  <text x="90" y="211" fill="#C5D0C6" font-family="Arial, sans-serif" font-size="20">Obligations coordinated across networks</text>
-  <rect x="88" y="275" width="282" height="168" rx="18" fill="#F4F2E9" fill-opacity=".08" stroke="#DCE8D8" stroke-opacity=".25"/>
-  <text x="116" y="316" fill="#BBD5B2" font-family="monospace" font-size="14" letter-spacing="2">CREDIT POSITION</text>
-  <text x="116" y="366" fill="#F3F4EC" font-family="Arial, sans-serif" font-size="32" font-weight="600">Collateral</text>
-  <text x="116" y="401" fill="#C5D0C6" font-family="Arial, sans-serif" font-size="17">secured obligation</text>
-  <circle cx="408" cy="359" r="5" fill="#BBD5B2"/>
-  <path d="M370 359H516M484 327L516 359L484 391" stroke="#BBD5B2" stroke-width="2"/>
-  <rect x="536" y="289" width="168" height="140" rx="24" fill="#BBD5B2"/>
-  <path d="M592 339H648M620 311V367M592 379H648" stroke="#22392D" stroke-width="5" stroke-linecap="round"/>
-  <text x="620" y="461" text-anchor="middle" fill="#E4EADF" font-family="monospace" font-size="14" letter-spacing="2">AUTHENTICATED</text>
-  <path d="M724 359H868M836 327L868 359L836 391" stroke="#BBD5B2" stroke-width="2"/>
-  <rect x="884" y="275" width="226" height="74" rx="14" fill="#F4F2E9" fill-opacity=".1" stroke="#DCE8D8" stroke-opacity=".28"/>
-  <circle cx="918" cy="312" r="9" fill="#BBD5B2"/>
-  <text x="941" y="319" fill="#F3F4EC" font-family="Arial, sans-serif" font-size="21" font-weight="600">Base</text>
-  <rect x="884" y="369" width="226" height="74" rx="14" fill="#F4F2E9" fill-opacity=".1" stroke="#DCE8D8" stroke-opacity=".28"/>
-  <circle cx="918" cy="406" r="9" fill="#BBD5B2"/>
-  <text x="941" y="413" fill="#F3F4EC" font-family="Arial, sans-serif" font-size="21" font-weight="600">Unichain</text>
-  <text x="88" y="618" fill="#BBD5B2" font-family="monospace" font-size="14" letter-spacing="2">COLLATERAL  /  REPAYMENT  /  REPLAY PROTECTION</text>
+  <g clip-path="url(#clip)">
+    <rect width="1200" height="720" fill="#07070B"/>
+    <path d="M0 593C206 547 333 544 485 557C623 569 748 607 891 574C1051 537 1100 420 1200 397V720H0V593Z" fill="url(#wave)"/>
+    <ellipse cx="1047" cy="420" rx="300" ry="265" fill="url(#violetGlow)"/>
+    <path d="M-50 638C245 495 461 471 635 511C800 549 857 604 1004 543C1096 505 1153 445 1263 420" stroke="#BC8CFF" stroke-opacity=".72"/>
+    <path d="M-50 654C247 511 462 487 636 527C801 565 858 620 1005 559C1097 521 1154 461 1264 436" stroke="#C9A6FF" stroke-opacity=".58"/>
+    <path d="M-50 670C248 527 463 503 637 543C802 581 859 636 1006 575C1098 537 1155 477 1265 452" stroke="#A96DFF" stroke-opacity=".55"/>
+    <path d="M-50 686C249 543 464 519 638 559C803 597 860 652 1007 591C1099 553 1156 493 1266 468" stroke="#A96DFF" stroke-opacity=".45"/>
+    <path d="M-50 702C250 559 465 535 639 575C804 613 861 668 1008 607C1100 569 1157 509 1267 484" stroke="#8E52EA" stroke-opacity=".42"/>
+    <path d="M-50 622C243 479 459 455 633 495C798 533 855 588 1002 527C1094 489 1151 429 1261 404" stroke="#A96DFF" stroke-opacity=".44"/>
+    <path d="M-50 606C241 463 457 439 631 479C796 517 853 572 1000 511C1092 473 1149 413 1259 388" stroke="#A96DFF" stroke-opacity=".34"/>
+    <path d="M-50 590C239 447 455 423 629 463C794 501 851 556 998 495C1090 457 1147 397 1257 372" stroke="#A96DFF" stroke-opacity=".28"/>
+    <circle cx="1024" cy="332" r="82" fill="url(#cyanGlow)"/>
+    <circle cx="1024" cy="332" r="3" fill="#9AFDF5"/>
+    <circle cx="448" cy="438" r="12" fill="#FFC58B" fill-opacity=".08"/>
+    <circle cx="448" cy="438" r="4" fill="#FFD49F"/>
+    <path d="M36 35L48 42V56L36 63L24 56V42L36 35Z" stroke="#F3F0F7" stroke-width="2"/>
+    <path d="M32 49L35 52L41 45" stroke="#F3F0F7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="60" y="54" fill="#F3F0F7" font-family="Arial, sans-serif" font-size="21" font-weight="600">Covenant</text>
+    <text x="600" y="154" text-anchor="middle" fill="#F4F0F7" font-family="Georgia, serif" font-size="56" letter-spacing="-1.5">Capital committed.</text>
+    <text x="600" y="220" text-anchor="middle" fill="#F4F0F7" font-family="Georgia, serif" font-size="56" letter-spacing="-1.5">Liquidity when it matters.</text>
+    <text x="600" y="267" text-anchor="middle" fill="#D1CDD8" font-family="Arial, sans-serif" font-size="19">Reserve capital in advance and coordinate liquidity across blockchain networks.</text>
+    <rect x="473" y="303" width="132" height="56" rx="4" fill="#A444F1"/>
+    <text x="539" y="337" text-anchor="middle" fill="#100D15" font-family="Arial, sans-serif" font-size="16" font-weight="600">Launch app</text>
+    <text x="631" y="337" fill="#F2EFF5" font-family="Arial, sans-serif" font-size="16" font-weight="600">Explore the execution ↗</text>
+  </g>
 </svg>
