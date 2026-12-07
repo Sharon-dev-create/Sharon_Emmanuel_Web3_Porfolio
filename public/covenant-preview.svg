@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" fill="none">
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1200" y2="720" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#17251E"/>
+      <stop offset="1" stop-color="#2B4437"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="600" y1="100" x2="600" y2="600" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#B8D7A7" stop-opacity=".2"/>
+      <stop offset="1" stop-color="#B8D7A7" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="720" fill="url(#background)"/>
+  <circle cx="602" cy="324" r="290" fill="url(#glow)"/>
+  <path d="M0 562H1200" stroke="#D8E6D6" stroke-opacity=".12"/>
+  <path d="M74 0V720M1126 0V720" stroke="#D8E6D6" stroke-opacity=".08"/>
+  <text x="88" y="106" fill="#BDD4B5" font-family="monospace" font-size="18" letter-spacing="4">CROSS-CHAIN CREDIT</text>
+  <text x="88" y="172" fill="#F3F4EC" font-family="Arial, sans-serif" font-size="52" font-weight="600" letter-spacing="-2">COVENANT</text>
+  <text x="90" y="211" fill="#C5D0C6" font-family="Arial, sans-serif" font-size="20">Obligations coordinated across networks</text>
+  <rect x="88" y="275" width="282" height="168" rx="18" fill="#F4F2E9" fill-opacity=".08" stroke="#DCE8D8" stroke-opacity=".25"/>
+  <text x="116" y="316" fill="#BBD5B2" font-family="monospace" font-size="14" letter-spacing="2">CREDIT POSITION</text>
+  <text x="116" y="366" fill="#F3F4EC" font-family="Arial, sans-serif" font-size="32" font-weight="600">Collateral</text>
+  <text x="116" y="401" fill="#C5D0C6" font-family="Arial, sans-serif" font-size="17">secured obligation</text>
+  <circle cx="408" cy="359" r="5" fill="#BBD5B2"/>
+  <path d="M370 359H516M484 327L516 359L484 391" stroke="#BBD5B2" stroke-width="2"/>
+  <rect x="536" y="289" width="168" height="140" rx="24" fill="#BBD5B2"/>
+  <path d="M592 339H648M620 311V367M592 379H648" stroke="#22392D" stroke-width="5" stroke-linecap="round"/>
+  <text x="620" y="461" text-anchor="middle" fill="#E4EADF" font-family="monospace" font-size="14" letter-spacing="2">AUTHENTICATED</text>
+  <path d="M724 359H868M836 327L868 359L836 391" stroke="#BBD5B2" stroke-width="2"/>
+  <rect x="884" y="275" width="226" height="74" rx="14" fill="#F4F2E9" fill-opacity=".1" stroke="#DCE8D8" stroke-opacity=".28"/>
+  <circle cx="918" cy="312" r="9" fill="#BBD5B2"/>
+  <text x="941" y="319" fill="#F3F4EC" font-family="Arial, sans-serif" font-size="21" font-weight="600">Base</text>
+  <rect x="884" y="369" width="226" height="74" rx="14" fill="#F4F2E9" fill-opacity=".1" stroke="#DCE8D8" stroke-opacity=".28"/>
+  <circle cx="918" cy="406" r="9" fill="#BBD5B2"/>
+  <text x="941" y="413" fill="#F3F4EC" font-family="Arial, sans-serif" font-size="21" font-weight="600">Unichain</text>
+  <text x="88" y="618" fill="#BBD5B2" font-family="monospace" font-size="14" letter-spacing="2">COLLATERAL  /  REPAYMENT  /  REPLAY PROTECTION</text>
+</svg>

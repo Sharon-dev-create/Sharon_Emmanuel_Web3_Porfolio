@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" fill="none">
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1200" y2="720" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#E9E8DF"/>
+      <stop offset="1" stop-color="#D7E2D6"/>
+    </linearGradient>
+    <linearGradient id="card" x1="672" y1="130" x2="1084" y2="602" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FCFBF6"/>
+      <stop offset="1" stop-color="#F1F0E8"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="720" fill="url(#background)"/>
+  <path d="M0 562H1200" stroke="#26382D" stroke-opacity=".1"/>
+  <path d="M74 0V720M1126 0V720" stroke="#26382D" stroke-opacity=".08"/>
+  <text x="88" y="106" fill="#52715A" font-family="monospace" font-size="18" letter-spacing="4">LEARN ON-CHAIN</text>
+  <text x="88" y="172" fill="#202820" font-family="Arial, sans-serif" font-size="52" font-weight="600" letter-spacing="-2">ED3HUB</text>
+  <text x="90" y="211" fill="#526052" font-family="Arial, sans-serif" font-size="20">Learning, credentials and payments</text>
+  <rect x="88" y="274" width="452" height="227" rx="18" fill="#24372C"/>
+  <text x="120" y="316" fill="#BFD6B6" font-family="monospace" font-size="14" letter-spacing="2">YOUR LEARNING PATH</text>
+  <text x="120" y="365" fill="#F5F4ED" font-family="Arial, sans-serif" font-size="28" font-weight="600">Smart Contract</text>
+  <text x="120" y="401" fill="#F5F4ED" font-family="Arial, sans-serif" font-size="28" font-weight="600">Foundations</text>
+  <rect x="120" y="438" width="338" height="7" rx="3.5" fill="#F5F4ED" fill-opacity=".2"/>
+  <rect x="120" y="438" width="218" height="7" rx="3.5" fill="#BFD6B6"/>
+  <text x="120" y="474" fill="#CDD8CA" font-family="monospace" font-size="13" letter-spacing="1">64% COMPLETE</text>
+  <rect x="594" y="130" width="516" height="414" rx="22" fill="url(#card)" stroke="#26382D" stroke-opacity=".14"/>
+  <text x="634" y="178" fill="#667166" font-family="monospace" font-size="13" letter-spacing="2">COURSE CREDENTIAL</text>
+  <circle cx="852" cy="322" r="94" fill="#E2E9DB"/>
+  <circle cx="852" cy="322" r="73" stroke="#6D8B6D" stroke-width="2"/>
+  <path d="M824 323L843 342L883 299" stroke="#45674D" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="852" y="455" text-anchor="middle" fill="#26342A" font-family="Arial, sans-serif" font-size="24" font-weight="600">Completion verified</text>
+  <text x="852" y="487" text-anchor="middle" fill="#667166" font-family="monospace" font-size="13" letter-spacing="1">NFT CERTIFICATE · ERC-721</text>
+  <text x="88" y="618" fill="#52715A" font-family="monospace" font-size="14" letter-spacing="2">COURSES  /  TOKENIZED PAYMENTS  /  VERIFIABLE CREDENTIALS</text>
+</svg>

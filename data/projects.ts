@@ -24,6 +24,7 @@ export const projects: Project[] = [
     number: "01",
     slug: "covenant",
     name: "COVENANT",
+    image: "/covenant-preview.svg",
     title: "COVENANT: CROSS-CHAIN CREDIT INFRASTRUCTURE",
     summary:
       "A cross-chain financial infrastructure project designed to coordinate obligations and settlement across blockchain networks.",
@@ -60,6 +61,7 @@ export const projects: Project[] = [
     number: "02",
     slug: "ed3hub",
     name: "ED3HUB",
+    image: "/ed3hub-preview.svg",
     title: "ED3HUB: WEB3 EDUCATIONAL INFRASTRUCTURE",
     summary:
       "A decentralized educational platform integrating learning workflows with blockchain payments, tokenized incentives and NFT credentials.",

@@ -97,7 +97,7 @@ export default function Capabilities() {
   return (
     <section
       id="capabilities"
-      className="bg-[#eeede5] px-page-mobile py-20 md:px-page-desktop md:py-28"
+      className="bg-background px-page-mobile py-20 md:px-page-desktop md:py-28"
     >
       <div className="mx-auto max-w-[1240px]">
         <div className="mb-10 grid gap-5 md:mb-14 md:grid-cols-12 md:items-end">
