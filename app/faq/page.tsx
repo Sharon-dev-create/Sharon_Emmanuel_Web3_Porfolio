@@ -16,13 +16,13 @@ export default function FAQPage() {
               06 - FAQS
             </div>
 
-            <h1 className="mt-6 font-display text-[2.8rem] leading-[0.95] tracking-[-0.06em] text-foreground md:text-[4.2rem] xl:text-[4rem]">
+            <h2 className="mt-6 font-display text-[2.8rem] leading-[0.95] tracking-[-0.06em] text-foreground md:text-[4.2rem] xl:text-[4rem]">
               Have questions?
               <br />
               i have answered a
               <br />
               few
-            </h1>
+            </h2>
           </div>
 
           <FaqAccordion />

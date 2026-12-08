@@ -9,7 +9,7 @@ export default function ContactForm() {
   const [subject, setSubject] = useState("");
   const [details, setDetails] = useState("");
 
-  function handleSubmit(e: React.FormEvent) {
+  function handleSubmit(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault();
     const encodedSubject = encodeURIComponent(subject || `Software engineering inquiry from ${name || "a potential client"}`);
     const body = encodeURIComponent(
@@ -35,7 +35,7 @@ export default function ContactForm() {
           value={name}
           onChange={(e) => setName(e.target.value)}
           placeholder="e.g. Satoshi Nakamoto"
-          className="w-full bg-transparent border-0 border-b border-editorial-border px-0 py-4 font-body text-body-md text-foreground placeholder:text-muted focus:outline-none focus:border-b-accent-green"
+          className="w-full bg-transparent border-0 border-b border-editorial-border px-0 py-4 font-body text-body-md text-foreground placeholder:text-muted focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent-green focus:border-b-accent-green"
         />
       </div>
 

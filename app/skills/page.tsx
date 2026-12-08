@@ -18,9 +18,9 @@ export default function SkillsPage() {
           </div>
 
           <div className="max-w-[720px]">
-            <h1 className="font-display text-[2.8rem] leading-[0.95] tracking-[-0.06em] text-foreground md:text-[4.2rem] xl:text-[4rem]">
+            <h2 className="font-display text-[2.8rem] leading-[0.95] tracking-[-0.06em] text-foreground md:text-[4.2rem] xl:text-[4rem]">
               Engineering across the full stack
-            </h1>
+            </h2>
           </div>
         </section>
 

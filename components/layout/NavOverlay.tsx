@@ -64,7 +64,7 @@ export default function NavOverlay({
               <Link
                 href={link.href}
                 onClick={onClose}
-                className="font-display text-headline-mobile md:text-display uppercase tracking-tighter hover:translate-x-4 transition-transform duration-500 inline-block"
+                className="font-display text-headline-mobile md:text-display uppercase tracking-tighter hover:translate-x-4 transition-transform duration-500 inline-block focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent-green"
               >
                 {link.label}
               </Link>

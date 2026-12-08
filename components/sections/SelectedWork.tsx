@@ -3,8 +3,6 @@ import Link from "next/link";
 import { projects } from "@/data/projects";
 import Eyebrow from "@/components/ui/Eyebrow";
 
-const filters = ["ALL PROJECTS", "NEAR", "ETHEREUM / EVM", "SMART CONTRACTS"];
-
 function projectCategory(project: (typeof projects)[number]) {
   if (project.tags.includes("NEAR")) return "NEAR";
   if (project.tags.includes("SOLIDITY")) return "ETHEREUM / EVM";
@@ -23,22 +21,6 @@ export default function SelectedWork() {
           <p className="max-w-xl text-sm leading-6 text-muted-variant md:text-base">
             Product interfaces and on-chain systems, built from the first interaction to the underlying contracts.
           </p>
-        </div>
-
-        <div aria-label="Project categories" className="mb-8 flex gap-2 overflow-x-auto pb-2 md:mb-10">
-          {filters.map((filter, index) => (
-            <span
-              key={filter}
-              aria-current={index === 0 ? "true" : undefined}
-              className={`shrink-0 rounded-full border px-4 py-2 font-mono text-[10px] uppercase tracking-[0.08em] ${
-                index === 0
-                  ? "border-foreground bg-foreground text-background"
-                  : "border-editorial-border bg-surface text-muted-variant"
-              }`}
-            >
-              {filter}
-            </span>
-          ))}
         </div>
 
         <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 md:gap-7">
@@ -112,6 +94,11 @@ export default function SelectedWork() {
                       GitHub <span aria-hidden="true">↗</span>
                     </a>
                   </div>
+                  {project.slug === "covenant" && (
+                    <Link href="/projects/covenant#frontend-proof" className="mt-3 font-mono text-[10px] uppercase tracking-[0.09em] text-accent-green underline underline-offset-4 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent-green">
+                      Frontend flow: repayment draft ↗
+                    </Link>
+                  )}
                   {isFlagship && (
                     <p className="mt-3 font-mono text-[9px] uppercase tracking-[0.08em] text-muted">
                       Read-only demo · No live payouts

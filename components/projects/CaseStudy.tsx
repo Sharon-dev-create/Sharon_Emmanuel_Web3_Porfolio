@@ -27,8 +27,13 @@ export default function CaseStudy({ project }: { project: Project }) {
           </div>
           <div className="flex flex-wrap gap-6">
             <ArrowLink href={project.github} external>
-              VIEW ON GITHUB
+              SOURCE CODE
             </ArrowLink>
+            {project.slug === "covenant" && (
+              <ArrowLink href="https://github.com/Sharon-dev-create/covenant/blob/main/docs/M4E2_LIVE_FINANCIAL_EXECUTION.md" external>
+                TESTNET RECEIPTS
+              </ArrowLink>
+            )}
             {project.liveUrl && (
               <ArrowLink href={project.liveUrl} external>
                 VIEW LIVE PROJECT
@@ -44,6 +49,20 @@ export default function CaseStudy({ project }: { project: Project }) {
         href={project.imageHref ?? project.liveUrl}
         className="h-72 md:h-[420px] mb-section"
       />
+
+      {project.slug === "covenant" && (
+        <section id="frontend-proof" className="mb-section scroll-mt-24 border-t border-editorial-border pt-8">
+          <Eyebrow>FRONTEND FLOW / COVENANT</Eyebrow>
+          <h2 className="mt-3 font-display text-headline-md">Repayment draft and wallet state</h2>
+          <p className="mt-4 max-w-3xl text-body-md text-muted-variant">
+            A borrower checks the current debt, prepares a repayment amount, then reviews the transaction before sending it. Editing the amount clears the prepared draft so the user cannot submit a simulation for an amount that is no longer on screen. After a delayed response or network change, the app should refresh the debt and require a new draft before continuing.
+          </p>
+          <div className="mt-5 flex flex-wrap gap-5 font-mono text-label uppercase">
+            <a className="link-underline" href="https://github.com/Sharon-dev-create/covenant/tree/main" target="_blank" rel="noreferrer">Covenant source ↗</a>
+          </div>
+          <p className="mt-4 max-w-3xl font-mono text-[10px] uppercase text-muted">The public evidence reviewed documents the read and event model; it does not expose a screenshot or browser test proving delayed-response and network-change handling.</p>
+        </section>
+      )}
 
       {project.architectureImage && (
         <figure className="mb-section border border-editorial-border bg-white/60 p-4 md:p-8">

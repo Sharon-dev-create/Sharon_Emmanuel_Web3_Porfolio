@@ -27,7 +27,7 @@ export const projects: Project[] = [
     image: "/covenant-preview.svg",
     title: "COVENANT: CROSS-CHAIN CREDIT INFRASTRUCTURE",
     summary:
-      "A cross-chain financial infrastructure project designed to coordinate obligations and settlement across blockchain networks.",
+      "Testnet proof of concept: a Reactive risk signal triggered a callback that paid 200 cMOCK toward simulated market debt, reducing it from 800 to 600 cMOCK.",
     tags: ["SOLIDITY", "BASE", "UNICHAIN", "REACTIVE"],
     concepts: [
       "Cross-chain credit obligations",
@@ -41,19 +41,19 @@ export const projects: Project[] = [
     sections: [
       {
         heading: "The problem",
-        body: ["Financial obligations coordinated across multiple networks require explicit state, authenticated callbacks and recovery behavior to avoid inconsistent settlement."],
+        body: ["A simulated lending position needs to react to a risk signal and reduce market debt through a verifiable cross-chain callback."],
       },
       {
         heading: "Solution and contribution",
-        body: ["Covenant explores Solidity-based financial protocol architecture for cross-chain credit coordination across Base and Unichain, with collateral and repayment workflows."],
+        body: ["I built and tested the Solidity credit and callback flow. In one documented testnet run, Reactive observed a risk signal and triggered a callback that paid 200 cMOCK toward simulated market debt, reducing it from 800 to 600 cMOCK. The testnet execution used cMOCK and a simulated lending market; it was not real-money settlement."],
       },
       {
         heading: "Engineering challenges",
-        body: ["The design emphasizes callback authentication, replay protection, financial safety invariants, failure recovery and integration troubleshooting."],
+        body: ["The callback path authenticates the receiver and records the operation so duplicate or mismatched callbacks cannot execute the same draw again. The frontend repayment draft reads debt immediately before repayment; editing the amount clears the prepared draft so stale simulation data is not submitted. See the [frontend integration notes](https://github.com/Sharon-dev-create/covenant/blob/main/docs/FRONTEND_INTEGRATION.md) for the documented read and event model."],
       },
       {
         heading: "Testing and current status",
-        body: ["The repository is used for development and testing. No production readiness or live deployment should be inferred until the implementation and operational evidence are verified."],
+        body: ["Testnet proof of concept. [Testnet receipts](https://github.com/Sharon-dev-create/covenant/blob/main/docs/M4E2_LIVE_FINANCIAL_EXECUTION.md) document the signal, callback, 200 cMOCK draw, debt change and repayment. One run had a three-second block timestamp difference; that is not wall-clock latency or a benchmark. Production readiness, real-money settlement and guaranteed liquidation protection are not proven. Collateral release is unsupported in the recorded execution."],
       },
     ],
   },
@@ -64,7 +64,7 @@ export const projects: Project[] = [
     image: "/ed3hub-preview.svg",
     title: "ED3HUB: WEB3 EDUCATIONAL INFRASTRUCTURE",
     summary:
-      "A decentralized educational platform integrating learning workflows with blockchain payments, tokenized incentives and NFT credentials.",
+      "Smart contract work on course enrollment and payment escrow, completion records, reward NFTs, and instructor and treasury withdrawals.",
     tags: ["SOLIDITY", "ETHEREUM", "ERC-20", "ERC-721"],
     concepts: [
       "Course enrollment and completion",
@@ -82,15 +82,15 @@ export const projects: Project[] = [
       },
       {
         heading: "Solution and contribution",
-        body: ["Ed3Hub integrates Solidity smart contract functionality with course enrollment, completion, payment, escrow and incentive workflows."],
+        body: ["My contribution is the Solidity contract work documented in this repository. CourseManager handles course creation, ETH/ERC-20 enrollment, escrowed funds, completion marking, reward minting and withdrawals; Ed3Nft provides ERC-721 completion certificates. The README documents instructor and treasury pull payments with configurable platform fees."],
       },
       {
         heading: "Security and testing",
-        body: ["The implementation applies access control and reentrancy protection patterns and is supported by smart contract testing and deployment workflows."],
+        body: ["The repository includes Foundry unit tests, Ownable and AccessControl restrictions, and ReentrancyGuard patterns. See the [source code](https://github.com/Sharon-dev-create/Ed3Hub-Smart-Contract/tree/main/src), [unit tests](https://github.com/Sharon-dev-create/Ed3Hub-Smart-Contract/tree/main/test/unit) and [repository README](https://github.com/Sharon-dev-create/Ed3Hub-Smart-Contract#readme)."],
       },
       {
         heading: "Current status",
-        body: ["The repository is the smart contract project for Ed3Hub. Deployment and production readiness should be verified separately."],
+        body: ["The public repository is a fork of doyinsayo/Ed3Hub. It documents contract features and tests, but does not establish user adoption, business impact or production operation. Deployment status should be verified separately."],
       },
     ],
   },

@@ -14,13 +14,14 @@ export default function ContactPage() {
         <div className="hidden md:block md:col-span-2" />
         <div className="col-span-1 md:col-span-8">
           <Eyebrow className="block mb-8">05/ CONTACT</Eyebrow>
-          <h1 className="font-display text-headline-mobile md:text-display mb-8 uppercase">
+          <h2 className="font-display text-headline-mobile md:text-display mb-8 uppercase">
             LET&apos;S CONNECT
-          </h1>
+          </h2>
           <Divider className="mb-12" />
           <p className="font-body text-body-lg text-muted-variant max-w-3xl mb-16">
             I’m open to blockchain engineering opportunities, integration work, product collaborations, and Web3 development projects.
           </p>
+          <p className="mb-8 font-mono text-label uppercase text-muted-variant">This form opens your email app with a prefilled message. If it does not open, email <a className="link-underline text-foreground" href="mailto:topgee171@gmail.com">topgee171@gmail.com</a> directly.</p>
           <ContactForm />
         </div>
         <div className="hidden md:block md:col-span-2" />

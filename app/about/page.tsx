@@ -22,13 +22,6 @@ const education = [
   { title: "Solidity Smart Contract Development", organization: "Cyfrin Updraft", year: "Professional Certification" },
 ];
 
-const contributions = [
-  ["Veritasor", "Cookie consent enforcement, consent-aware browser storage, preference synchronization and privacy regression testing."],
-  ["StellarProof", "Reusable frontend pagination, offset-based navigation, loading/error/empty states and pagination metadata validation."],
-  ["RevMarket", "Staging API integration remediation, API revision compatibility and process lifecycle or cleanup reliability."],
-  ["Soroban Quest", "Stellar Soroban smart contract feature implementation and test improvements."],
-];
-
 export default function AboutPage() {
   return (
     <div id="about" className="max-w-screen-2xl mx-auto w-full px-page-mobile md:px-page-desktop pt-20 pb-24 md:pt-28 md:pb-32">
@@ -36,9 +29,9 @@ export default function AboutPage() {
       <section className="grid grid-cols-1 md:grid-cols-12 gap-gutter mb-section">
         <div className="md:col-span-7 md:col-start-6">
           <Eyebrow className="mb-4 block">01/ ABOUT</Eyebrow>
-          <h1 className="font-display text-headline-mobile md:text-display mb-8 tracking-[-0.055em]">
+          <h2 className="font-display text-headline-mobile md:text-display mb-8 tracking-[-0.055em]">
             BLOCKCHAIN ENGINEERING AT THE PROTOCOL LAYER
-          </h1>
+          </h2>
         </div>
       </section>
 
@@ -119,19 +112,6 @@ export default function AboutPage() {
             ))}
           </ul>
         </div>
-      </section>
-
-      <section className="grid grid-cols-1 md:grid-cols-12 gap-gutter mt-section">
-        <div className="md:col-span-12 border-t border-editorial-border pt-4 mb-10">
-          <Eyebrow>05/ OPEN-SOURCE CONTRIBUTIONS</Eyebrow>
-        </div>
-        {contributions.map(([name, description]) => (
-          <article key={name} className="md:col-span-6 border-t border-editorial-border py-6">
-            <h2 className="font-display text-headline-md">{name}</h2>
-            <p className="mt-3 max-w-xl font-body text-body-md text-muted-variant">{description}</p>
-            <p className="mt-4 font-mono text-label uppercase text-muted">Contribution status requires repository verification</p>
-          </article>
-        ))}
       </section>
 
       <section className="grid grid-cols-1 md:grid-cols-12 gap-gutter mt-section">
