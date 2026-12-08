@@ -49,11 +49,11 @@ export const projects: Project[] = [
       },
       {
         heading: "Engineering challenges",
-        body: ["The callback path authenticates the receiver and records the operation so duplicate or mismatched callbacks cannot execute the same draw again. The frontend repayment draft reads debt immediately before repayment; editing the amount clears the prepared draft so stale simulation data is not submitted. See the [frontend integration notes](https://github.com/Sharon-dev-create/covenant/blob/main/docs/FRONTEND_INTEGRATION.md) for the documented read and event model."],
+        body: ["The callback path authenticates the receiver and records the operation so duplicate or mismatched callbacks cannot execute the same draw again. The documented borrower flow reads debt immediately before repayment and re-simulates after approval. Editing the repayment amount should clear any prepared draft so stale simulation data is not submitted."],
       },
       {
         heading: "Testing and current status",
-        body: ["Testnet proof of concept. [Testnet receipts](https://github.com/Sharon-dev-create/covenant/blob/main/docs/M4E2_LIVE_FINANCIAL_EXECUTION.md) document the signal, callback, 200 cMOCK draw, debt change and repayment. One run had a three-second block timestamp difference; that is not wall-clock latency or a benchmark. Production readiness, real-money settlement and guaranteed liquidation protection are not proven. Collateral release is unsupported in the recorded execution."],
+        body: ["Testnet proof of concept. The linked testnet receipts document the signal, callback, 200 cMOCK draw, debt change and repayment. One run had a three-second block timestamp difference; that is not wall-clock latency or a benchmark. Production readiness, real-money settlement and guaranteed liquidation protection are not proven. Collateral release is unsupported in the recorded execution."],
       },
     ],
   },
@@ -86,7 +86,7 @@ export const projects: Project[] = [
       },
       {
         heading: "Security and testing",
-        body: ["The repository includes Foundry unit tests, Ownable and AccessControl restrictions, and ReentrancyGuard patterns. See the [source code](https://github.com/Sharon-dev-create/Ed3Hub-Smart-Contract/tree/main/src), [unit tests](https://github.com/Sharon-dev-create/Ed3Hub-Smart-Contract/tree/main/test/unit) and [repository README](https://github.com/Sharon-dev-create/Ed3Hub-Smart-Contract#readme)."],
+        body: ["The repository includes Foundry unit tests, Ownable and AccessControl restrictions, and ReentrancyGuard patterns. Source and unit tests are linked above."],
       },
       {
         heading: "Current status",
