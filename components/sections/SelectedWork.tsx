@@ -117,6 +117,9 @@ export default function SelectedWork() {
             <Link href="/projects/covenant#frontend-proof" className="mt-8 w-fit font-mono text-[10px] uppercase tracking-[0.09em] text-foreground underline underline-offset-4 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent-green">
               Frontend flow in Covenant case study ↗
             </Link>
+            <a href="#open-source" className="mt-4 w-fit font-mono text-[10px] uppercase tracking-[0.09em] text-accent-green underline underline-offset-4 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent-green">
+              StellarProof React dashboard pagination ↗
+            </a>
           </article>
           {projects.filter((project) => project.slug !== "covenant" && project.slug !== "ed3hub").map((project) => {
             const isFlagship = project.slug === "disburse";
