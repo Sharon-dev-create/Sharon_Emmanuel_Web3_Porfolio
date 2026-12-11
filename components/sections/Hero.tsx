@@ -25,9 +25,9 @@ export default function Hero() {
           </p>
           <p className="mt-4 font-mono text-label text-muted-variant">Based in Nigeria · Open to remote roles and short contracts.</p>
           <div className="mt-6 flex flex-wrap gap-3">
-            <GlassButton href="#work" variant="primary" arrow="right">VIEW SELECTED WORK</GlassButton>
-            <GlassButton href="/Sharon_Emmanuel_Resume.pdf" arrow="right" download>DOWNLOAD CV</GlassButton>
-            <GlassButton href={`mailto:${social.email}`} arrow="right">EMAIL ME</GlassButton>
+            <GlassButton href="#work" variant="primary" className="glass-button--pill" arrow="right">VIEW SELECTED WORK</GlassButton>
+            <GlassButton href="/Sharon_Emmanuel_Resume.pdf" className="glass-button--pill" arrow="right" download>DOWNLOAD CV</GlassButton>
+            <GlassButton href={`mailto:${social.email}`} className="glass-button--pill" arrow="right">EMAIL ME</GlassButton>
           </div>
           <div className="mt-4 flex flex-wrap gap-2">
             <GlassSocialLink profile="github" />

@@ -7,15 +7,23 @@
     --glass-duration: 280ms;
     --glass-reflection-duration: 560ms;
     --glass-ease: cubic-bezier(.2, .65, .3, 1);
-    --glass-fill: color-mix(in srgb, var(--color-surface) 78%, var(--color-editorial-border));
-    --glass-border: rgb(76 84 69 / 30%);
-    --glass-border-hover: var(--color-accent-green);
-    --glass-sheen: linear-gradient(152deg, rgb(255 255 255 / 84%), transparent 62%);
-    --glass-shadow: inset 0 1px 0 rgb(255 255 255 / 90%),
-      inset 0 -1px 0 rgb(52 66 49 / 9%), 0 2px 4px rgb(32 36 31 / 7%),
-      0 6px 14px -9px rgb(32 36 31 / 28%);
-    --glass-shadow-hover: inset 0 1px 0 white, inset 0 -1px 0 rgb(52 66 49 / 12%),
-      0 4px 7px rgb(32 36 31 / 10%), 0 11px 17px -10px rgb(32 36 31 / 30%);
+    --glass-fill: color-mix(in srgb, var(--color-surface) 88%, var(--color-editorial-border));
+    --glass-opacity: 72%;
+    --glass-border: rgb(71 80 65 / 28%);
+    --glass-border-hover: rgb(73 104 78 / 59%);
+    --glass-tint: rgb(73 104 78 / 9%);
+    --glass-rim: rgb(54 70 51 / 18%);
+    --glass-face:
+      radial-gradient(ellipse 94% 65% at 29% -7%, rgb(255 255 255 / 87%), transparent 76%),
+      linear-gradient(180deg, rgb(255 255 255 / 48%), transparent 41% 65%, var(--glass-tint) 100%);
+    --glass-depth:
+      inset 0 1px 0 rgb(255 255 255 / 96%),
+      inset 1px 0 1px rgb(255 255 255 / 63%),
+      inset -1px 0 2px var(--glass-rim),
+      inset 0 -1px 0 rgb(255 255 255 / 76%),
+      inset 0 -3px 5px var(--glass-rim);
+    --glass-shadow: var(--glass-depth), 0 1px 2px rgb(32 36 31 / 7%);
+    --glass-shadow-hover: var(--glass-depth), 0 1px 3px rgb(32 36 31 / 12%);
 
     position: relative;
     display: inline-flex;
@@ -31,7 +39,7 @@
     vertical-align: middle;
     border: 1px solid var(--glass-border);
     border-radius: var(--glass-radius);
-    background: var(--glass-sheen), var(--glass-fill);
+    background: var(--glass-face), var(--glass-fill);
     box-shadow: var(--glass-shadow);
     color: var(--color-ink);
     font: 600 0.75rem / 1.35 var(--font-mono);
@@ -45,7 +53,7 @@
 
   @supports ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
     .glass-button {
-      background: var(--glass-sheen), color-mix(in srgb, var(--glass-fill) 84%, transparent);
+      background: var(--glass-face), color-mix(in srgb, var(--glass-fill) var(--glass-opacity), transparent);
       -webkit-backdrop-filter: blur(var(--glass-blur));
       backdrop-filter: blur(var(--glass-blur));
     }
@@ -55,9 +63,12 @@
     --glass-height: 50px;
     --glass-padding: 18px;
     --glass-blur: 20px;
-    --glass-fill: color-mix(in srgb, var(--color-accent-green) 38%, var(--color-background));
-    --glass-border: color-mix(in srgb, var(--color-accent-green) 75%, transparent);
-    --glass-sheen: linear-gradient(156deg, rgb(255 255 255 / 93%) 0%, rgb(255 255 255 / 24%) 55%, rgb(73 104 78 / 12%) 100%);
+    --glass-fill: color-mix(in srgb, var(--color-accent-green) 39%, var(--color-background));
+    --glass-opacity: 85%;
+    --glass-border: rgb(73 104 78 / 59%);
+    --glass-border-hover: rgb(73 104 78 / 85%);
+    --glass-tint: rgb(73 104 78 / 22%);
+    --glass-rim: rgb(54 70 51 / 24%);
   }
 
   .glass-button--compact,
@@ -66,9 +77,14 @@
     --glass-padding: 11px;
     --glass-radius: 9px;
     --glass-blur: 12px;
-    --glass-shadow: inset 0 1px 0 rgb(255 255 255 / 88%), 0 1px 3px rgb(32 36 31 / 8%);
-    --glass-shadow-hover: inset 0 1px 0 white, 0 3px 6px rgb(32 36 31 / 13%);
+    --glass-rim: rgb(54 70 51 / 13%);
     font-size: 0.6875rem;
+  }
+
+  .glass-button--pill {
+    --glass-radius: 999px;
+    --glass-height: 50px;
+    --glass-padding: 19px;
   }
 
   .glass-button--icon {
@@ -86,10 +102,12 @@
 
   .glass-button::before {
     position: absolute;
-    inset: 1px;
+    inset: 1px auto 1px 0;
     z-index: -1;
-    border-radius: inherit;
-    background: linear-gradient(112deg, transparent 20%, rgb(255 255 255 / 62%) 49%, transparent 74%);
+    inline-size: 80%;
+    background: linear-gradient(114deg,
+      transparent 16%, rgb(255 255 255 / 20%) 43%,
+      rgb(255 255 255 / 66%) 51%, rgb(255 255 255 / 30%) 56%, transparent 69%);
     content: "";
     opacity: 0;
     pointer-events: none;
@@ -106,13 +124,13 @@
     .project-copy:hover .glass-button {
       border-color: var(--glass-border-hover);
       box-shadow: var(--glass-shadow-hover);
-      transform: translateY(-2px);
+      transform: translateY(-1px);
     }
 
     .glass-button:is(a, button, summary):not(:disabled, [aria-disabled="true"]):hover::before,
     .project-copy:hover .glass-button::before {
       opacity: 1;
-      transform: translateX(115%);
+      transform: translateX(145%);
       transition: transform var(--glass-reflection-duration) var(--glass-ease);
     }
 
@@ -124,13 +142,13 @@
 
   .glass-button:is(a, button, summary):not(:disabled, [aria-disabled="true"]):active,
   .project-copy:active .glass-button {
-    box-shadow: inset 0 1px 3px rgb(32 36 31 / 20%);
+    box-shadow: inset 0 2px 5px rgb(32 36 31 / 12%), var(--glass-depth);
     transform: scale(.98);
     transition-duration: 80ms;
   }
 
   .glass-button:is(:disabled, [aria-disabled="true"]) {
-    --glass-sheen: linear-gradient(152deg, rgb(255 255 255 / 43%), transparent 62%);
+    --glass-face: linear-gradient(152deg, rgb(255 255 255 / 43%), transparent 62%);
     --glass-shadow: inset 0 1px 0 rgb(255 255 255 / 64%);
     color: var(--color-muted-variant);
     cursor: not-allowed;
