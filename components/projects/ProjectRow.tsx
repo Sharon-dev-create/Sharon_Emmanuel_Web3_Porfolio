@@ -16,7 +16,7 @@ export default function ProjectRow({
     <div
       className={`project-row block border-editorial-border ${
         border === "top-bottom" ? "border-t border-b" : "border-t"
-      } ${featured ? "bg-[#eeede5] py-8 md:py-10" : "py-10 md:py-14"} grid grid-cols-1 md:grid-cols-12 gap-gutter group transition-colors duration-500 -mx-page-mobile md:-mx-page-desktop px-page-mobile md:px-page-desktop`}
+      } ${featured ? "bg-section py-8 md:py-10" : "py-10 md:py-14"} grid grid-cols-1 md:grid-cols-12 gap-gutter group transition-colors duration-500 -mx-page-mobile md:-mx-page-desktop px-page-mobile md:px-page-desktop`}
     >
       <div className="flex items-start justify-between md:col-span-2 md:flex-col md:justify-start md:gap-4">
         <span className="font-mono text-label text-muted">{project.number} / 04</span>

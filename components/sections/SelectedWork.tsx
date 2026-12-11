@@ -37,7 +37,7 @@ export default function SelectedWork() {
                 <Link
                   href={`/projects/${project.slug}`}
                   aria-label={`Read the ${project.name} case study`}
-                  className="relative block aspect-[1.55/1] overflow-hidden bg-[#e9e8df] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-[-3px] focus-visible:outline-accent-green"
+                  className="relative block aspect-[1.55/1] overflow-hidden bg-preview focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-[-3px] focus-visible:outline-accent-green"
                 >
                   {project.image && (
                     <Image
@@ -107,7 +107,7 @@ export default function SelectedWork() {
               </article>
             );
           })}
-          <article className="flex min-h-[430px] flex-col justify-between rounded-2xl border border-editorial-border bg-[#eeede5] p-6 md:p-8">
+          <article className="flex min-h-[430px] flex-col justify-between rounded-2xl border border-editorial-border bg-section p-6 md:p-8">
             <div>
               <p className="font-mono text-[10px] uppercase tracking-[0.1em] text-accent-green">03 / FRONTEND FLOW</p>
               <h3 className="mt-6 max-w-lg font-display text-2xl font-medium leading-tight tracking-[-0.04em] md:text-3xl">Preparing a repayment without carrying stale transaction state</h3>
@@ -122,7 +122,7 @@ export default function SelectedWork() {
 
             return (
               <article key={project.slug} className="work-card group overflow-hidden rounded-2xl border border-editorial-border bg-surface transition-[border-color,transform,box-shadow] duration-300 hover:-translate-y-1 hover:border-foreground/30 hover:shadow-[0_18px_45px_rgba(32,33,30,0.08)]">
-                <Link href={`/projects/${project.slug}`} aria-label={`Read the ${project.name} case study`} className="relative block aspect-[1.55/1] overflow-hidden bg-[#e9e8df] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-[-3px] focus-visible:outline-accent-green">
+                <Link href={`/projects/${project.slug}`} aria-label={`Read the ${project.name} case study`} className="relative block aspect-[1.55/1] overflow-hidden bg-preview focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-[-3px] focus-visible:outline-accent-green">
                   {project.image && <Image src={project.image} alt={`${project.name} project interface`} fill sizes="(max-width: 639px) 100vw, (max-width: 1100px) 50vw, 580px" className="object-cover object-top transition-transform duration-700 ease-out group-hover:scale-[1.025]" />}
                   <span className="absolute left-4 top-4 rounded-full border border-white/70 bg-background/90 px-3 py-1.5 font-mono text-[9px] uppercase tracking-[0.08em] text-foreground backdrop-blur-sm">{projectCategory(project)}</span>
                   {isFlagship && <span className="absolute right-4 top-4 rounded-full bg-[#20382b] px-3 py-1.5 font-mono text-[9px] uppercase tracking-[0.08em] text-white">Supporting work</span>}

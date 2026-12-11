@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import NavOverlay from "./NavOverlay";
+import ThemeToggle from "./ThemeToggle";
 import Link from "next/link";
 import GlassButton from "@/components/ui/GlassButton";
 
@@ -35,28 +36,31 @@ export default function Header() {
   return (
     <>
       <header className="w-full sticky top-0 z-40 bg-background border-b border-editorial-border">
-        <div className="flex justify-between items-center w-full px-page-mobile md:px-page-desktop py-4 max-w-screen-2xl mx-auto">
+        <div className="flex justify-between items-center gap-2 w-full px-page-mobile md:px-page-desktop py-4 max-w-screen-2xl mx-auto">
           <Link
             href="/#home"
-            className="flex items-center gap-3 transition-opacity duration-300 hover:opacity-70"
+            className="flex min-w-0 items-center gap-2 sm:gap-3 transition-opacity duration-300 hover:opacity-70"
           >
-            <span className="material-symbols-outlined text-2xl leading-none">
+            <span className="material-symbols-outlined text-2xl leading-none max-[380px]:hidden">
               terminal
             </span>
-            <span className="font-display text-lg font-medium tracking-[-0.045em] text-foreground md:text-xl">
+            <span className="font-display text-lg font-medium tracking-[-0.045em] text-foreground max-[380px]:text-sm md:text-xl">
               SHARON EMMANUEL
             </span>
           </Link>
-          <GlassButton
-            ref={triggerRef}
-            type="button"
-            onClick={() => setOpen(true)}
-            aria-expanded={open}
-            aria-controls="nav-overlay"
-            variant="compact"
-          >
-            MENU
-          </GlassButton>
+          <div className="flex shrink-0 items-center gap-2">
+            <ThemeToggle />
+            <GlassButton
+              ref={triggerRef}
+              type="button"
+              onClick={() => setOpen(true)}
+              aria-expanded={open}
+              aria-controls="nav-overlay"
+              variant="compact"
+            >
+              MENU
+            </GlassButton>
+          </div>
         </div>
       </header>
       <NavOverlay open={open} onClose={dismissMenu} onNavigate={() => setOpen(false)} />

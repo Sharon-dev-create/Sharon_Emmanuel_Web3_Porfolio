@@ -9,7 +9,7 @@ export const metadata: Metadata = {
 
 export default function SkillsPage() {
   return (
-    <div id="skills" className="mx-auto w-full max-w-screen-2xl bg-[#eeede5] px-page-mobile py-16 md:px-page-desktop md:py-24">
+    <div id="skills" className="mx-auto w-full max-w-screen-2xl bg-section px-page-mobile py-16 md:px-page-desktop md:py-24">
 
       <main className="pt-8 md:pt-12">
         <section className="grid gap-4 md:gap-6">
@@ -26,7 +26,7 @@ export default function SkillsPage() {
 
         <section className="mt-12 grid gap-4 md:grid-cols-2">
           {skillGroups.map((group, index) => (
-            <div key={group.title} className={`border border-editorial-border p-6 md:p-8 ${index === 0 ? "bg-background md:row-span-2" : "bg-white/55"}`}>
+            <div key={group.title} className={`border border-editorial-border p-6 md:p-8 ${index === 0 ? "bg-background md:row-span-2" : "bg-panel/55"}`}>
               <span className="font-mono text-label text-muted">0{index + 1} / CAPABILITY</span>
               <h2 className="mt-4 font-display text-headline-md tracking-tight text-foreground">
                 {group.title}

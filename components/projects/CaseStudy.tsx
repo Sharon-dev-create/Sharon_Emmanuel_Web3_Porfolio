@@ -65,7 +65,7 @@ export default function CaseStudy({ project }: { project: Project }) {
       )}
 
       {project.architectureImage && (
-        <figure className="mb-section border border-editorial-border bg-white/60 p-4 md:p-8">
+        <figure className="mb-section border border-editorial-border bg-panel/60 p-4 md:p-8">
           <Image
             src={project.architectureImage}
             alt={`System architecture diagram for ${project.name}`}

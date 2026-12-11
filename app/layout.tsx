@@ -31,8 +31,15 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="en" className="h-full">
+    <html lang="en" className="h-full" suppressHydrationWarning>
       <head>
+        <script dangerouslySetInnerHTML={{
+          __html: `try {
+            if (localStorage.getItem("portfolio-theme") === "dark") {
+              document.documentElement.dataset.theme = "dark";
+            }
+          } catch {}`,
+        }} />
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link
           rel="preconnect"

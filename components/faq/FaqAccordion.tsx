@@ -60,8 +60,8 @@ export default function FaqAccordion() {
   const [openIndex, setOpenIndex] = useState(0);
 
   return (
-    <div className="rounded-[28px] border border-editorial-border bg-white/35 p-2 shadow-[0_1px_0_rgba(17,17,17,0.03)] backdrop-blur-sm md:p-3">
-      <div className="rounded-[22px] border border-editorial-border bg-white/20">
+    <div className="rounded-[28px] border border-editorial-border bg-panel/35 p-2 shadow-[0_1px_0_rgba(17,17,17,0.03)] backdrop-blur-sm md:p-3">
+      <div className="rounded-[22px] border border-editorial-border bg-panel/20">
         {faqs.map((item, index) => {
           const isOpen = openIndex === index;
 
