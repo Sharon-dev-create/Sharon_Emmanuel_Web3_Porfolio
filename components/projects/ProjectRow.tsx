@@ -35,9 +35,9 @@ export default function ProjectRow({
               <Tag key={tag}>{tag}</Tag>
             ))}
           </div>
-          <span className="font-mono text-label uppercase tracking-widest flex items-center gap-2 w-fit group-hover:text-foreground transition-colors">
+          <span className="glass-button glass-button--compact w-fit">
             READ CASE STUDY{" "}
-            <span className="group-hover:translate-x-1 transition-transform duration-300">
+            <span className="glass-button__arrow" aria-hidden="true">
               →
             </span>
           </span>

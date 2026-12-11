@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import GlassButton from "@/components/ui/GlassButton";
 
 const faqs = [
   {
@@ -69,12 +70,13 @@ export default function FaqAccordion() {
               key={item.question}
               className="border-b border-editorial-border last:border-b-0"
             >
-              <button
+              <GlassButton
                 type="button"
                 onClick={() => setOpenIndex(isOpen ? -1 : index)}
                 aria-expanded={isOpen}
                 aria-controls={`faq-answer-${index}`}
-                className="flex w-full cursor-pointer items-center justify-between gap-4 px-4 py-4 text-left text-[1rem] font-medium tracking-[-0.02em] text-foreground md:px-6 md:text-[1.1rem]"
+                variant="compact"
+                className="w-full justify-between gap-4 px-4 py-3 text-left font-body text-base font-medium tracking-tight normal-case md:px-6 md:text-[1.1rem]"
               >
                 <span className="flex items-center gap-4">
                   <span
@@ -86,22 +88,22 @@ export default function FaqAccordion() {
                 </span>
 
                 <span
+                  aria-hidden="true"
                   className={`material-symbols-outlined text-xl text-foreground/50 transition-transform duration-200 ${
                     isOpen ? "rotate-180" : ""
                   }`}
                 >
                   expand_more
                 </span>
-              </button>
+              </GlassButton>
 
-              {isOpen && (
-                <div
-                  id={`faq-answer-${index}`}
-                  className="px-4 pb-5 pt-2 text-[0.98rem] leading-relaxed text-foreground/80 md:px-6 md:text-[1.02rem]"
-                >
-                  {item.answer}
-                </div>
-              )}
+              <div
+                id={`faq-answer-${index}`}
+                hidden={!isOpen}
+                className="px-4 pb-5 pt-2 text-[0.98rem] leading-relaxed text-foreground/80 md:px-6 md:text-[1.02rem]"
+              >
+                {item.answer}
+              </div>
             </div>
           );
         })}

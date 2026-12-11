@@ -1,4 +1,5 @@
-import Link from "next/link";
+import GlassButton from "@/components/ui/GlassButton";
+import GlassSocialLink from "@/components/ui/GlassSocialLink";
 import { social } from "@/data/social";
 
 export default function Footer() {
@@ -8,35 +9,11 @@ export default function Footer() {
         <div className="font-mono text-label uppercase tracking-widest text-foreground">
           © 2026 {social.name.toUpperCase()} / BLOCKCHAIN &amp; INTEGRATION ENGINEER
         </div>
-        <div className="flex flex-wrap gap-8 font-mono text-label uppercase">
-          <a
-            href={social.github}
-            target="_blank"
-            rel="noreferrer"
-            className="text-muted-variant hover:text-foreground transition-colors duration-300 underline-offset-4 hover:underline"
-          >
-            GitHub
-          </a>
-          <Link
-            href="/#faq"
-            className="text-muted-variant hover:text-foreground transition-colors duration-300 underline-offset-4 hover:underline"
-          >
-            FAQ
-          </Link>
-          <a
-            href={`mailto:${social.email}`}
-            className="text-muted-variant hover:text-foreground transition-colors duration-300 underline-offset-4 hover:underline"
-          >
-            Email
-          </a>
-          <a
-            href={social.linkedin}
-            target="_blank"
-            rel="noreferrer"
-            className="text-muted-variant hover:text-foreground transition-colors duration-300 underline-offset-4 hover:underline"
-          >
-            LinkedIn
-          </a>
+        <div className="flex flex-wrap items-center gap-2">
+          <GlassSocialLink profile="github" />
+          <GlassButton href="/#faq" variant="compact">FAQ</GlassButton>
+          <GlassSocialLink profile="email" />
+          <GlassSocialLink profile="linkedin" />
         </div>
       </div>
     </footer>

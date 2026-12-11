@@ -3,6 +3,7 @@
 import { useEffect, useRef, useState } from "react";
 import NavOverlay from "./NavOverlay";
 import Link from "next/link";
+import GlassButton from "@/components/ui/GlassButton";
 
 export default function Header() {
   const [open, setOpen] = useState(false);
@@ -15,12 +16,16 @@ export default function Header() {
     };
   }, [open]);
 
+  function dismissMenu() {
+    setOpen(false);
+    requestAnimationFrame(() => triggerRef.current?.focus());
+  }
+
   useEffect(() => {
     if (!open) return;
     function onKeyDown(event: KeyboardEvent) {
       if (event.key === "Escape") {
-        setOpen(false);
-        requestAnimationFrame(() => triggerRef.current?.focus());
+        dismissMenu();
       }
     }
     document.addEventListener("keydown", onKeyDown);
@@ -42,19 +47,19 @@ export default function Header() {
               SHARON EMMANUEL
             </span>
           </Link>
-          <button
+          <GlassButton
             ref={triggerRef}
             type="button"
             onClick={() => setOpen(true)}
             aria-expanded={open}
             aria-controls="nav-overlay"
-            className="rounded-full border border-editorial-border px-4 py-2.5 font-mono text-[10px] uppercase tracking-[0.16em] text-muted-variant transition-colors duration-200 hover:border-foreground hover:bg-[#eeede5] hover:text-foreground"
+            variant="compact"
           >
             MENU
-          </button>
+          </GlassButton>
         </div>
       </header>
-      <NavOverlay open={open} onClose={() => setOpen(false)} />
+      <NavOverlay open={open} onClose={dismissMenu} onNavigate={() => setOpen(false)} />
     </>
   );
 }

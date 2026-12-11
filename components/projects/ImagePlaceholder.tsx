@@ -21,8 +21,8 @@ export default function ImagePlaceholder({
         className="object-cover transition-transform duration-700 ease-out group-hover:scale-[1.03]"
       />
       {href && (
-        <span className="absolute inset-0 flex items-center justify-center bg-foreground/0 font-mono text-label uppercase tracking-widest text-background opacity-0 transition-all duration-500 group-hover:bg-foreground/75 group-hover:opacity-100">
-          OPEN PROJECT <span className="ml-2 transition-transform duration-500 group-hover:translate-x-1">→</span>
+        <span aria-hidden="true" className="absolute inset-0 flex items-center justify-center bg-foreground/35 opacity-0 transition-opacity duration-300 group-hover:opacity-100 group-focus-visible/preview:opacity-100">
+          <span className="glass-button glass-button--compact">OPEN PROJECT <span aria-hidden="true">→</span></span>
         </span>
       )}
     </>
@@ -45,7 +45,7 @@ export default function ImagePlaceholder({
       className={`${image ? "relative overflow-hidden" : "border border-editorial-border bg-surface p-1 relative overflow-hidden"} ${className}`}
     >
       {href ? (
-        <a href={href} target="_blank" rel="noreferrer" className="absolute inset-0 z-10">
+        <a href={href} target="_blank" rel="noreferrer" aria-label={`Open project preview: ${label}`} className="group/preview absolute inset-0 z-10 focus-visible:outline-offset-[-3px]">
           {content}
         </a>
       ) : (

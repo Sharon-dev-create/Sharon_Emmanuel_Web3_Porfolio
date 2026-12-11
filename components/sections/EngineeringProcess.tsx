@@ -62,8 +62,8 @@ export default function EngineeringProcess() {
                 className="group border-b border-editorial-border"
                 open={index === 0}
               >
-                <summary className="flex cursor-pointer list-none items-center gap-4 py-5 text-left focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-foreground [&::-webkit-details-marker]:hidden md:py-6">
-                  <span className="shrink-0 font-mono text-label text-muted">
+                <summary className="glass-button glass-button--compact flex w-full list-none gap-4 py-4 text-left normal-case [&::-webkit-details-marker]:hidden">
+                  <span className="shrink-0 font-mono text-label text-muted-variant">
                     0{index + 1}
                   </span>
                   <span className="flex-1 font-display text-lg tracking-[-0.025em] md:text-xl">
@@ -71,7 +71,7 @@ export default function EngineeringProcess() {
                   </span>
                   <span
                     aria-hidden="true"
-                    className="flex h-7 w-7 shrink-0 items-center justify-center border border-editorial-border font-mono text-base text-muted transition-transform duration-200 group-open:rotate-45"
+                    className="shrink-0 text-base text-muted-variant transition-transform duration-200 group-open:rotate-45"
                   >
                     +
                   </span>

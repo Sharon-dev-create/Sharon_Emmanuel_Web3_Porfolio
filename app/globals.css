@@ -1,4 +1,5 @@
 @import "tailwindcss";
+@import "./glass-buttons.css";
 
 @theme {
   /* Colors — warm editorial ivory palette from the Stitch design */

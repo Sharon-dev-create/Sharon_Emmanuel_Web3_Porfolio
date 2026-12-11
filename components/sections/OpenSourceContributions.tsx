@@ -1,3 +1,4 @@
+import GlassButton from "@/components/ui/GlassButton";
 import Eyebrow from "@/components/ui/Eyebrow";
 import { contributions } from "@/data/contributions";
 
@@ -39,15 +40,16 @@ export default function OpenSourceContributions() {
               <p className="mb-7 text-sm leading-6 text-muted-variant">
                 {contribution.description}
               </p>
-              <a
+              <GlassButton
                 href={contribution.url}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="mt-auto w-fit font-mono text-[10px] uppercase tracking-[0.09em] text-foreground underline underline-offset-4 transition-colors hover:text-accent-green focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent-green"
+                variant="compact"
+                arrow="external"
+                className="mt-auto self-start"
               >
                 View {contribution.project} PR {contribution.pullRequest}
-                <span aria-hidden="true"> ↗</span>
-              </a>
+              </GlassButton>
             </article>
           ))}
         </div>

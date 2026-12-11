@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import { social } from "@/data/social";
+import GlassButton from "@/components/ui/GlassButton";
 
 export default function ContactForm() {
   const [name, setName] = useState("");
@@ -97,17 +98,9 @@ export default function ContactForm() {
       </div>
 
       <div className="pt-8 flex justify-start">
-        <button
-          type="submit"
-          className="border border-foreground px-8 py-4 flex items-center gap-2 cursor-pointer transition-colors duration-200 hover:bg-foreground hover:text-background"
-        >
-          <span className="font-mono text-label uppercase tracking-widest">
-            SEND MESSAGE
-          </span>
-          <span className="material-symbols-outlined text-sm">
-            arrow_forward
-          </span>
-        </button>
+        <GlassButton type="submit" variant="primary" arrow="right">
+          SEND MESSAGE
+        </GlassButton>
       </div>
     </form>
   );

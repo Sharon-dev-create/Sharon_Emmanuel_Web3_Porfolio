@@ -1,0 +1,204 @@
+@layer components {
+  .glass-button {
+    --glass-height: 48px;
+    --glass-radius: 12px;
+    --glass-padding: 16px;
+    --glass-blur: 16px;
+    --glass-duration: 280ms;
+    --glass-reflection-duration: 560ms;
+    --glass-ease: cubic-bezier(.2, .65, .3, 1);
+    --glass-fill: color-mix(in srgb, var(--color-surface) 78%, var(--color-editorial-border));
+    --glass-border: rgb(76 84 69 / 30%);
+    --glass-border-hover: var(--color-accent-green);
+    --glass-sheen: linear-gradient(152deg, rgb(255 255 255 / 84%), transparent 62%);
+    --glass-shadow: inset 0 1px 0 rgb(255 255 255 / 90%),
+      inset 0 -1px 0 rgb(52 66 49 / 9%), 0 2px 4px rgb(32 36 31 / 7%),
+      0 6px 14px -9px rgb(32 36 31 / 28%);
+    --glass-shadow-hover: inset 0 1px 0 white, inset 0 -1px 0 rgb(52 66 49 / 12%),
+      0 4px 7px rgb(32 36 31 / 10%), 0 11px 17px -10px rgb(32 36 31 / 30%);
+
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-inline-size: 44px;
+    min-block-size: var(--glass-height);
+    max-inline-size: 100%;
+    padding: 8px var(--glass-padding);
+    overflow: hidden;
+    isolation: isolate;
+    vertical-align: middle;
+    border: 1px solid var(--glass-border);
+    border-radius: var(--glass-radius);
+    background: var(--glass-sheen), var(--glass-fill);
+    box-shadow: var(--glass-shadow);
+    color: var(--color-ink);
+    font: 600 0.75rem / 1.35 var(--font-mono);
+    letter-spacing: .07em;
+    text-transform: uppercase;
+    text-decoration: none;
+    cursor: pointer;
+    transition: transform var(--glass-duration) var(--glass-ease),
+      border-color var(--glass-duration) ease, box-shadow var(--glass-duration) ease;
+  }
+
+  @supports ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+    .glass-button {
+      background: var(--glass-sheen), color-mix(in srgb, var(--glass-fill) 84%, transparent);
+      -webkit-backdrop-filter: blur(var(--glass-blur));
+      backdrop-filter: blur(var(--glass-blur));
+    }
+  }
+
+  .glass-button--primary {
+    --glass-height: 50px;
+    --glass-padding: 18px;
+    --glass-blur: 20px;
+    --glass-fill: color-mix(in srgb, var(--color-accent-green) 38%, var(--color-background));
+    --glass-border: color-mix(in srgb, var(--color-accent-green) 75%, transparent);
+    --glass-sheen: linear-gradient(156deg, rgb(255 255 255 / 93%) 0%, rgb(255 255 255 / 24%) 55%, rgb(73 104 78 / 12%) 100%);
+  }
+
+  .glass-button--compact,
+  .glass-button--icon {
+    --glass-height: 44px;
+    --glass-padding: 11px;
+    --glass-radius: 9px;
+    --glass-blur: 12px;
+    --glass-shadow: inset 0 1px 0 rgb(255 255 255 / 88%), 0 1px 3px rgb(32 36 31 / 8%);
+    --glass-shadow-hover: inset 0 1px 0 white, 0 3px 6px rgb(32 36 31 / 13%);
+    font-size: 0.6875rem;
+  }
+
+  .glass-button--icon {
+    --glass-radius: 50%;
+    --glass-padding: 0px;
+    inline-size: 44px;
+    block-size: 44px;
+    flex: none;
+  }
+
+  .glass-button--icon svg {
+    inline-size: 17px;
+    block-size: 17px;
+  }
+
+  .glass-button::before {
+    position: absolute;
+    inset: 1px;
+    z-index: -1;
+    border-radius: inherit;
+    background: linear-gradient(112deg, transparent 20%, rgb(255 255 255 / 62%) 49%, transparent 74%);
+    content: "";
+    opacity: 0;
+    pointer-events: none;
+    transform: translateX(-115%);
+  }
+
+  .glass-button__arrow {
+    flex: none;
+    transition: transform var(--glass-duration) var(--glass-ease);
+  }
+
+  @media (hover: hover) and (pointer: fine) {
+    .glass-button:is(a, button, summary):not(:disabled, [aria-disabled="true"]):hover,
+    .project-copy:hover .glass-button {
+      border-color: var(--glass-border-hover);
+      box-shadow: var(--glass-shadow-hover);
+      transform: translateY(-2px);
+    }
+
+    .glass-button:is(a, button, summary):not(:disabled, [aria-disabled="true"]):hover::before,
+    .project-copy:hover .glass-button::before {
+      opacity: 1;
+      transform: translateX(115%);
+      transition: transform var(--glass-reflection-duration) var(--glass-ease);
+    }
+
+    .glass-button:is(a, button, summary):not(:disabled, [aria-disabled="true"]):hover .glass-button__arrow,
+    .project-copy:hover .glass-button__arrow {
+      transform: translateX(3px);
+    }
+  }
+
+  .glass-button:is(a, button, summary):not(:disabled, [aria-disabled="true"]):active,
+  .project-copy:active .glass-button {
+    box-shadow: inset 0 1px 3px rgb(32 36 31 / 20%);
+    transform: scale(.98);
+    transition-duration: 80ms;
+  }
+
+  .glass-button:is(:disabled, [aria-disabled="true"]) {
+    --glass-sheen: linear-gradient(152deg, rgb(255 255 255 / 43%), transparent 62%);
+    --glass-shadow: inset 0 1px 0 rgb(255 255 255 / 64%);
+    color: var(--color-muted-variant);
+    cursor: not-allowed;
+  }
+
+  .glass-button[aria-busy="true"] {
+    cursor: progress;
+  }
+
+  .glass-button__spinner {
+    position: absolute;
+    inset: 3px 3px auto auto;
+    inline-size: 9px;
+    block-size: 9px;
+    border: 1px solid currentColor;
+    border-inline-end-color: transparent;
+    border-radius: 50%;
+    animation: glass-spin 800ms linear infinite;
+  }
+
+  @keyframes glass-spin {
+    to { transform: rotate(1turn); }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .glass-button,
+    .glass-button__arrow,
+    .glass-button::before {
+      transition: none !important;
+      transform: none !important;
+    }
+
+    .glass-button::before {
+      display: none;
+    }
+
+    .glass-button__spinner {
+      animation: none !important;
+    }
+  }
+
+  @media (forced-colors: active) {
+    .glass-button {
+      border-color: ButtonText;
+      color: ButtonText;
+    }
+
+    a.glass-button {
+      border-color: LinkText;
+      color: LinkText;
+    }
+
+    .glass-button:is(:disabled, [aria-disabled="true"]) {
+      border-color: GrayText;
+      color: GrayText;
+    }
+  }
+}
+
+.glass-button:focus-visible,
+.project-copy:focus-visible .glass-button {
+  outline: 2px solid var(--color-accent-green);
+  outline-offset: 3px;
+}
+
+@media (forced-colors: active) {
+  .glass-button:focus-visible,
+  .project-copy:focus-visible .glass-button {
+    outline-color: Highlight;
+  }
+}

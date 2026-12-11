@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
+import GlassButton from "@/components/ui/GlassButton";
 import { projects } from "@/data/projects";
 import Eyebrow from "@/components/ui/Eyebrow";
 
@@ -68,36 +69,34 @@ export default function SelectedWork() {
                   <p className="mb-6 max-w-[58ch] text-sm leading-6 text-muted-variant">
                     {project.summary}
                   </p>
-                  <div className="mt-auto flex flex-wrap items-center gap-x-5 gap-y-3 border-t border-editorial-border pt-4">
-                    <Link
-                      href={`/projects/${project.slug}`}
-                      className="font-mono text-[10px] uppercase tracking-[0.09em] text-foreground transition-colors hover:text-accent-green focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent-green"
-                    >
-                      Case study <span aria-hidden="true">↗</span>
-                    </Link>
+                  <div className="mt-auto flex flex-wrap items-center gap-2 border-t border-editorial-border pt-4">
+                    <GlassButton
+                      href={`/projects/${project.slug}`} variant="compact" arrow="external">
+                      Case study
+                    </GlassButton>
                     {hasLiveDemo && project.liveUrl && (
-                      <a
+                      <GlassButton
                         href={project.liveUrl}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="font-mono text-[10px] uppercase tracking-[0.09em] text-muted-variant transition-colors hover:text-foreground focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent-green"
+                        variant="compact"
+                        arrow="external"
                       >
-                        Live demo <span aria-hidden="true">↗</span>
-                      </a>
+                        Live demo
+                      </GlassButton>
                     )}
-                    <a
+                    <GlassButton
                       href={project.github}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="font-mono text-[10px] uppercase tracking-[0.09em] text-muted-variant transition-colors hover:text-foreground focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent-green"
+                      variant="compact"
+                      arrow="external"
                     >
-                      GitHub <span aria-hidden="true">↗</span>
-                    </a>
+                      GitHub
+                    </GlassButton>
                   </div>
                   {project.slug === "covenant" && (
-                    <Link href="/projects/covenant#frontend-proof" className="mt-3 font-mono text-[10px] uppercase tracking-[0.09em] text-accent-green underline underline-offset-4 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent-green">
-                      Frontend flow: repayment draft ↗
-                    </Link>
+                    <GlassButton href="/projects/covenant#frontend-proof" variant="compact" arrow="external" className="mt-3 self-start">Frontend flow: repayment draft</GlassButton>
                   )}
                   {isFlagship && (
                     <p className="mt-3 font-mono text-[9px] uppercase tracking-[0.08em] text-muted">
@@ -114,12 +113,8 @@ export default function SelectedWork() {
               <h3 className="mt-6 max-w-lg font-display text-2xl font-medium leading-tight tracking-[-0.04em] md:text-3xl">Preparing a repayment without carrying stale transaction state</h3>
               <p className="mt-4 max-w-[58ch] text-sm leading-6 text-muted-variant">Covenant’s borrower flow starts with a debt read and a repayment draft. Changing the amount should invalidate that draft so the reviewed transaction matches what the user intends to send.</p>
             </div>
-            <Link href="/projects/covenant#frontend-proof" className="mt-8 w-fit font-mono text-[10px] uppercase tracking-[0.09em] text-foreground underline underline-offset-4 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent-green">
-              Frontend flow in Covenant case study ↗
-            </Link>
-            <a href="#open-source" className="mt-4 w-fit font-mono text-[10px] uppercase tracking-[0.09em] text-accent-green underline underline-offset-4 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent-green">
-              StellarProof React dashboard pagination ↗
-            </a>
+            <GlassButton href="/projects/covenant#frontend-proof" variant="compact" arrow="external" className="mt-8 self-start">Frontend flow in Covenant case study</GlassButton>
+            <GlassButton href="#open-source" variant="compact" arrow="external" className="mt-4 self-start">StellarProof React dashboard pagination</GlassButton>
           </article>
           {projects.filter((project) => project.slug !== "covenant" && project.slug !== "ed3hub").map((project) => {
             const isFlagship = project.slug === "disburse";
@@ -136,10 +131,10 @@ export default function SelectedWork() {
                   <span className="mb-3 font-mono text-[10px] tracking-[0.1em] text-muted">{project.number} / {projects.length.toString().padStart(2, "0")}</span>
                   <h3 className="mb-3 font-display text-xl font-medium leading-tight tracking-[-0.04em] md:text-2xl">{project.title.split(":")[0]}</h3>
                   <p className="mb-6 max-w-[58ch] text-sm leading-6 text-muted-variant">{project.summary}</p>
-                  <div className="mt-auto flex flex-wrap items-center gap-x-5 gap-y-3 border-t border-editorial-border pt-4">
-                    <Link href={`/projects/${project.slug}`} className="font-mono text-[10px] uppercase tracking-[0.09em] text-foreground">Case study ↗</Link>
-                    {hasLiveDemo && project.liveUrl && <a href={project.liveUrl} target="_blank" rel="noopener noreferrer" className="font-mono text-[10px] uppercase tracking-[0.09em] text-muted-variant">Live demo ↗</a>}
-                    <a href={project.github} target="_blank" rel="noopener noreferrer" className="font-mono text-[10px] uppercase tracking-[0.09em] text-muted-variant">Source code ↗</a>
+                  <div className="mt-auto flex flex-wrap items-center gap-2 border-t border-editorial-border pt-4">
+                    <GlassButton href={`/projects/${project.slug}`} variant="compact" arrow="external">Case study</GlassButton>
+                    {hasLiveDemo && project.liveUrl && <GlassButton href={project.liveUrl} target="_blank" rel="noopener noreferrer" variant="compact" arrow="external">Live demo</GlassButton>}
+                    <GlassButton href={project.github} target="_blank" rel="noopener noreferrer" variant="compact" arrow="external">Source code</GlassButton>
                   </div>
                   {isFlagship && <p className="mt-3 font-mono text-[9px] uppercase tracking-[0.08em] text-muted">Read-only demo · No live payouts</p>}
                 </div>

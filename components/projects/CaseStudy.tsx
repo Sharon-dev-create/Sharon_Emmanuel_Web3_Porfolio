@@ -1,6 +1,6 @@
 import Eyebrow from "@/components/ui/Eyebrow";
 import Tag from "@/components/ui/Tag";
-import ArrowLink from "@/components/ui/ArrowLink";
+import GlassButton from "@/components/ui/GlassButton";
 import ImagePlaceholder from "./ImagePlaceholder";
 import Image from "next/image";
 import type { Project } from "@/data/projects";
@@ -26,18 +26,18 @@ export default function CaseStudy({ project }: { project: Project }) {
             ))}
           </div>
           <div className="flex flex-wrap gap-6">
-            <ArrowLink href={project.github} external>
+            <GlassButton href={project.github} external arrow="external">
               SOURCE CODE
-            </ArrowLink>
+            </GlassButton>
             {project.slug === "covenant" && (
-              <ArrowLink href="https://github.com/Sharon-dev-create/covenant/blob/main/docs/M4E2_LIVE_FINANCIAL_EXECUTION.md" external>
+              <GlassButton href="https://github.com/Sharon-dev-create/covenant/blob/main/docs/M4E2_LIVE_FINANCIAL_EXECUTION.md" external arrow="external">
                 TESTNET RECEIPTS
-              </ArrowLink>
+              </GlassButton>
             )}
             {project.liveUrl && (
-              <ArrowLink href={project.liveUrl} external>
+              <GlassButton href={project.liveUrl} variant="primary" external arrow="external">
                 VIEW LIVE PROJECT
-              </ArrowLink>
+              </GlassButton>
             )}
           </div>
         </div>
@@ -58,7 +58,7 @@ export default function CaseStudy({ project }: { project: Project }) {
             A borrower checks the current debt, prepares a repayment amount, then reviews the transaction before sending it. Editing the amount clears the prepared draft so the user cannot submit a simulation for an amount that is no longer on screen. After a delayed response or network change, the app should refresh the debt and require a new draft before continuing.
           </p>
           <div className="mt-5 flex flex-wrap gap-5 font-mono text-label uppercase">
-            <a className="link-underline" href="https://github.com/Sharon-dev-create/covenant/tree/main" target="_blank" rel="noreferrer">Covenant source ↗</a>
+            <GlassButton href="https://github.com/Sharon-dev-create/covenant/tree/main" variant="compact" external arrow="external">Covenant source</GlassButton>
           </div>
           <p className="mt-4 max-w-3xl font-mono text-[10px] uppercase text-muted">The public evidence reviewed documents the read and event model; it does not expose a screenshot or browser test proving delayed-response and network-change handling.</p>
         </section>

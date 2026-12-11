@@ -1,5 +1,6 @@
 import { social } from "@/data/social";
-import ArrowLink from "@/components/ui/ArrowLink";
+import GlassButton from "@/components/ui/GlassButton";
+import GlassSocialLink from "@/components/ui/GlassSocialLink";
 import Eyebrow from "@/components/ui/Eyebrow";
 
 export default function Hero() {
@@ -24,14 +25,14 @@ export default function Hero() {
           </p>
           <p className="mt-4 font-mono text-label text-muted-variant">Based in Nigeria · Open to remote roles and short contracts.</p>
           <div className="mt-6 flex flex-wrap gap-3">
-            <ArrowLink href="#work" className="border-foreground bg-foreground px-5 py-4 text-background hover:bg-accent-green hover:border-accent-green">VIEW SELECTED WORK</ArrowLink>
-            <ArrowLink href="/Sharon_Emmanuel_Resume.pdf" className="border-editorial-border px-5 py-4" download>DOWNLOAD CV</ArrowLink>
-            <ArrowLink href={`mailto:${social.email}`} className="border-editorial-border px-5 py-4">EMAIL ME</ArrowLink>
+            <GlassButton href="#work" variant="primary" arrow="right">VIEW SELECTED WORK</GlassButton>
+            <GlassButton href="/Sharon_Emmanuel_Resume.pdf" arrow="right" download>DOWNLOAD CV</GlassButton>
+            <GlassButton href={`mailto:${social.email}`} arrow="right">EMAIL ME</GlassButton>
           </div>
-          <div className="mt-4 flex flex-wrap gap-5 font-mono text-label uppercase text-muted">
-            <a href={social.github} target="_blank" rel="noreferrer" className="link-underline">GitHub ↗</a>
-            <a href={social.linkedin} target="_blank" rel="noreferrer" className="link-underline">LinkedIn ↗</a>
-            <a href={`mailto:${social.email}`} className="link-underline">Email ↗</a>
+          <div className="mt-4 flex flex-wrap gap-2">
+            <GlassSocialLink profile="github" />
+            <GlassSocialLink profile="linkedin" />
+            <GlassSocialLink profile="email" />
           </div>
         </div>
       </div>
